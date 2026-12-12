@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de compras | Mundo Tech</title>
+    <link rel="icon" type="image/png" href="imagenes/favicon.png">
+    <link rel="stylesheet" href="css/carrito.css">
+    <link rel="stylesheet" href="css/navbar.css">
+</head>
+<body>
+    <!-- ===== NAVBAR DEL PROYECTO (une todas las páginas) ===== -->
+    <nav class="mt-navbar" aria-label="Secciones de Mundo Tech">
+        <div class="mt-navbar__contenido">
+            <a class="mt-navbar__marca" href="index.html">Mund<span class="mt-navbar__punto"></span><span class="mt-navbar__tech">Tech</span></a>
+            <ul class="mt-navbar__lista">
+            <li><a class="mt-navbar__enlace" href="index.html">Inicio</a></li>
+            <li><a class="mt-navbar__enlace" href="categorias.html">Categorías</a></li>
+            <li><a class="mt-navbar__enlace" href="productos.html">Productos</a></li>
+            <li><a class="mt-navbar__enlace mt-navbar__enlace--activo" href="carrito.html" aria-current="page">Carrito</a></li>
+            <li><a class="mt-navbar__enlace" href="pasarela-pagos.html">Pasarela de pago</a></li>
+            <li><a class="mt-navbar__enlace" href="login.html">Mi cuenta</a></li>
+            </ul>
+        </div>
+    </nav>
+    <div class="encabezado">
+    <header class="header1">
+        <a href="index.html" class="logo_carrito"><img src="imagenes/logo-carrito.png" alt="Mundo Tech"></a>
+
+        <div class="paso">
+        <div class="pasos activo">
+            <div class="circulo"></div>
+            Carrito
+        </div>
+
+        <div class="pasos">
+            <div class="circulo"></div>
+            Entrega
+        </div>
+        <div class="pasos">
+            <div class="circulo"></div>
+            Pago
+        </div>
+        </div>
+    </header>
+
+
+    <h2>Carrito de Compras</h2>
+
+    </div>
+
+    <main class="main_carrito">
+        <!-- Los productos los dibuja js/carrito.js con la misma estructura (article_carrito) -->
+        <section class="section_carrito" id="lista-carrito">
+        </section>
+
+            <div class="resumen_pedido">
+                <h2>Resumen del pedido</h2>
+                <p id="resumen-cantidad">0 productos</p>
+
+                <form class="codigo_descuento" id="form-cupon">
+                    <label for="input-cupon">Código de descuento</label>
+                    <div>
+                    <input type="text" id="input-cupon" placeholder="Ej.: MUNDOTECH10" autocomplete="off">
+                    <button type="submit">Aplicar</button>
+                    </div>
+                    <small id="mensaje-cupon"></small>
+                </form>
+
+                <div>
+                <span>Subtotal</span>
+                <span id="resumen-subtotal">0,00</span>
+                </div>
+
+                <div id="fila-descuento" hidden>
+                    <span id="etiqueta-descuento">Descuento</span>
+                    <span id="resumen-descuento">0,00</span>
+                </div>
+
+                <div>
+                    <span>Envio</span>
+                    <span id="resumen-envio">Gratis</span>
+                </div>
+
+                <div>
+                    <span>IGV (18 %) incluido</span>
+                    <span id="resumen-igv">0,00</span>
+                </div>
+
+                <div class="total_carrito">
+                    <span>Total</span>
+                    <span id="resumen-total">0,00</span>
+                </div>
+
+                <button id="btn-pagar">
+                    <a href="pasarela-pagos.html">CONTINUAR CON EL PAGO</a>
+                </button>
+
+                <button id="btn-paypal" class="boton_paypal">
+                    <a href="pasarela-pagos.html?metodo=paypal">PAGAR CON PAYPAL</a>
+                </button>
+
+                <a href="productos.html" class="seguir_comprando">Seguir comprando</a>
+
+            </div>
+
+    </main>
+
+    <script src="js/productos.js"></script>
+    <script src="js/tienda.js"></script>
+    <script src="js/carrito.js"></script>
+</body>
+</html>

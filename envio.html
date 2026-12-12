@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zonas, tiempos y costos de envío de Mundo Tech en Lima.">
+    <title>Envío | Mundo Tech</title>
+
+    <link rel="icon" type="image/png" href="imagenes/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" type="text/css" href="css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="css/productos.css">
+    <link rel="stylesheet" type="text/css" href="css/paginas.css">
+    <link rel="stylesheet" type="text/css" href="css/navbar.css">
+</head>
+<body>
+    <!-- ===== NAVBAR DEL PROYECTO (une todas las páginas) ===== -->
+    <nav class="mt-navbar" aria-label="Secciones de Mundo Tech">
+        <div class="mt-navbar__contenido">
+            <a class="mt-navbar__marca" href="index.html">Mund<span class="mt-navbar__punto"></span><span class="mt-navbar__tech">Tech</span></a>
+            <ul class="mt-navbar__lista">
+            <li><a class="mt-navbar__enlace" href="index.html">Inicio</a></li>
+            <li><a class="mt-navbar__enlace" href="categorias.html">Categorías</a></li>
+            <li><a class="mt-navbar__enlace" href="productos.html">Productos</a></li>
+            <li><a class="mt-navbar__enlace" href="carrito.html">Carrito</a></li>
+            <li><a class="mt-navbar__enlace" href="pasarela-pagos.html">Pasarela de pago</a></li>
+            <li><a class="mt-navbar__enlace" href="login.html">Mi cuenta</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- =================== HEADER GLOBAL (lo dibuja js/cabecera.js) =================== -->
+    <header class="cabecera" id="cabecera"></header>
+
+    <main class="contenedor info">
+        <nav class="migas" aria-label="Ruta de navegación">
+            <ol>
+                <li><a href="index.html">Inicio</a></li>
+                <li>Información</li>
+                <li>Envío</li>
+            </ol>
+        </nav>
+
+        <aside class="bloque info-menu" aria-label="Páginas informativas">
+            <h2 class="bloque-titulo">Información</h2>
+            <nav>
+                <ul>
+                    <li><a href="reembolso.html"><i class="fas fa-undo-alt"></i> Política de reembolso</a></li>
+                    <li><a href="envio.html" aria-current="page"><i class="fas fa-truck"></i> Envío</a></li>
+                    <li><a href="privacidad.html"><i class="fas fa-user-shield"></i> Política de privacidad</a></li>
+                    <li><a href="terminos.html"><i class="fas fa-file-contract"></i> Términos del servicio</a></li>
+                    <li><a href="contacto.html"><i class="fas fa-headset"></i> Contacto</a></li>
+                    <li><a href="cookies.html"><i class="fas fa-cookie-bite"></i> Cookies</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <article class="info-contenido">
+            <h1>Envío</h1>
+            <p class="info-actualizado">Última actualización: noviembre de 2026</p>
+
+            <p>Hacemos envíos a domicilio en <strong>Lima Metropolitana</strong>. El tiempo de entrega depende de tu distrito y se muestra en cada producto.</p>
+
+            <h2>Tiempos de entrega por distrito</h2>
+            <table class="tabla-info">
+                <thead>
+                    <tr><th scope="col">Zona</th><th scope="col">Distritos</th><th scope="col">Tiempo</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Lima centro</td><td>Miraflores, San Isidro, Santiago de Surco, San Borja, Barranco, Surquillo, Lince</td><td><strong>24 horas</strong></td></tr>
+                    <tr><td>Lima ampliada</td><td>Jesús María, Magdalena del Mar, Pueblo Libre, San Miguel, Cercado de Lima, La Molina, Breña, La Victoria, Chorrillos</td><td><strong>48 horas</strong></td></tr>
+                </tbody>
+            </table>
+
+            <h2>Costo de envío</h2>
+            <div class="destacado">
+                <i class="fas fa-shipping-fast"></i>
+                <p><strong>Envío gratis</strong> en compras desde S/ 299.00. Para compras menores, el envío cuesta S/ 15.00.</p>
+            </div>
+
+            <h2>¿Cómo recibo mi pedido?</h2>
+            <ul>
+                <li>Entregamos de lunes a sábado, de 9:00 a 20:00.</li>
+                <li>Te enviamos un mensaje al celular cuando el repartidor esté en camino.</li>
+                <li>Debe recibir el pedido una persona mayor de edad, mostrando su documento de identidad.</li>
+                <li>Revisa que la caja llegue sellada antes de firmar la guía de entrega.</li>
+            </ul>
+
+            <h2>Pedidos con productos agotados</h2>
+            <p>Si un producto se agota después de tu compra, te avisaremos y podrás elegir entre esperar la reposición, cambiarlo por otro o recibir el reembolso completo.</p>
+
+        </article>
+    </main>
+
+    <footer class="pie" id="pie"></footer>
+    <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+    <script src="js/productos.js"></script>
+    <script src="js/tienda.js"></script>
+    <script src="js/cabecera.js"></script>
+</body>
+</html>

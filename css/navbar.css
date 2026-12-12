@@ -1,0 +1,127 @@
+/* =========================================================
+   MUNDO TECH - Navbar del proyecto (une las páginas del grupo)
+   ---------------------------------------------------------
+   - Se coloca como primer elemento del <body> en cada página.
+   - Todas las clases empiezan con "mt-navbar" para no chocar
+     con los estilos de cada integrante.
+   - Se usan medidas en px (no rem) porque algunas páginas
+     cambian el font-size del <html>.
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&display=swap');
+
+.mt-navbar,
+.mt-navbar * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', Arial, Helvetica, sans-serif;
+    line-height: 1.2;
+}
+
+.mt-navbar {
+    display: block;
+    width: 100%;
+    background-color: #0F172A;   /* negro azulado del brief */
+    border-bottom: 3px solid #D85A30; /* naranja del brief */
+}
+
+.mt-navbar__contenido {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    max-width: 1280px;
+    height: 48px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Marca --- */
+.mt-navbar__marca {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.mt-navbar__punto {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin: 4px 2px 0;
+    border-radius: 50%;
+    background-color: #94A3B8;
+}
+
+.mt-navbar__tech {
+    color: #33C2E6;
+}
+
+/* --- Enlaces --- */
+.mt-navbar__lista {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin-left: auto;
+    list-style: none;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.mt-navbar__lista::-webkit-scrollbar {
+    display: none;
+}
+
+.mt-navbar__lista li {
+    list-style: none;
+}
+
+.mt-navbar__enlace {
+    display: block;
+    padding: 8px 14px;
+    border-radius: 6px;
+    color: #CBD5E1;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.mt-navbar__enlace:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #FFFFFF;
+}
+
+.mt-navbar__enlace:focus-visible {
+    outline: 2px solid #378ADD;
+    outline-offset: 2px;
+}
+
+/* Página actual */
+.mt-navbar__enlace--activo,
+.mt-navbar__enlace--activo:hover {
+    background-color: #0C447C;
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+/* --- Celular: la marca se achica y los enlaces se deslizan --- */
+@media (max-width: 700px) {
+    .mt-navbar__contenido {
+        gap: 12px;
+        padding: 0 12px;
+    }
+
+    .mt-navbar__marca {
+        font-size: 16px;
+    }
+
+    .mt-navbar__enlace {
+        padding: 8px 10px;
+        font-size: 13px;
+    }
+}

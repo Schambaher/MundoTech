@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Inicia sesión en Mundo Tech para comprar más rápido.">
+    <title>Iniciar sesión | Mundo Tech</title>
+
+    <link rel="icon" type="image/png" href="imagenes/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" type="text/css" href="css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="css/productos.css">
+    <link rel="stylesheet" type="text/css" href="css/paginas.css">
+    <link rel="stylesheet" type="text/css" href="css/navbar.css">
+</head>
+<body data-pagina="login">
+    <!-- ===== NAVBAR DEL PROYECTO (une todas las páginas) ===== -->
+    <nav class="mt-navbar" aria-label="Secciones de Mundo Tech">
+        <div class="mt-navbar__contenido">
+            <a class="mt-navbar__marca" href="index.html">Mund<span class="mt-navbar__punto"></span><span class="mt-navbar__tech">Tech</span></a>
+            <ul class="mt-navbar__lista">
+            <li><a class="mt-navbar__enlace" href="index.html">Inicio</a></li>
+            <li><a class="mt-navbar__enlace" href="categorias.html">Categorías</a></li>
+            <li><a class="mt-navbar__enlace" href="productos.html">Productos</a></li>
+            <li><a class="mt-navbar__enlace" href="carrito.html">Carrito</a></li>
+            <li><a class="mt-navbar__enlace" href="pasarela-pagos.html">Pasarela de pago</a></li>
+            <li><a class="mt-navbar__enlace mt-navbar__enlace--activo" href="login.html" aria-current="page">Mi cuenta</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- =================== HEADER GLOBAL (lo dibuja js/cabecera.js) =================== -->
+    <header class="cabecera" id="cabecera"></header>
+
+    <main class="contenedor cuenta">
+        <section class="cuenta-tarjeta" aria-labelledby="login-titulo">
+            <h1 id="login-titulo">Iniciar sesión</h1>
+            <p class="cuenta-subtitulo">Ingresa con tu correo para comprar más rápido y ver tus pedidos.</p>
+
+            <form id="form-login" novalidate>
+                <div class="campo">
+                    <label for="login-correo">Correo electrónico</label>
+                    <input type="email" id="login-correo" autocomplete="email" placeholder="tucorreo@ejemplo.com" required>
+                </div>
+                <div class="campo">
+                    <label for="login-clave">Contraseña</label>
+                    <input type="password" id="login-clave" autocomplete="current-password" required>
+                </div>
+                <div class="cuenta-opciones">
+                    <label class="check"><input type="checkbox" id="login-recordar" checked> <span>Recordarme</span></label>
+                    <button type="button" class="enlace" data-ver-clave="login-clave">Mostrar</button>
+                </div>
+                <button type="submit" class="btn btn-naranja">Ingresar</button>
+                <p class="cuenta-pie"><a href="registro.html?recuperar=1">¿Olvidaste la contraseña?</a></p>
+
+                <p class="separador">o inicia sesión con tu cuenta</p>
+                <div class="redes">
+                    <button type="button" class="btn-red" data-red="Facebook"><i class="fab fa-facebook"></i> Facebook</button>
+                    <button type="button" class="btn-red" data-red="Google"><i class="fab fa-google"></i> Google</button>
+                </div>
+                <p class="cuenta-pie">¿Aún no tienes cuenta? <a href="registro.html">Regístrate</a></p>
+            </form>
+
+            <div id="sesion-activa" hidden>
+                <p class="codigo-demo"><i class="fas fa-user-check"></i> Iniciaste sesión como <strong id="sesion-correo" style="font-size:15px;letter-spacing:0"></strong></p>
+                <a class="btn btn-naranja" href="productos.html">Seguir comprando</a>
+                <button type="button" class="btn btn-borde" id="btn-cerrar-sesion">Cerrar sesión</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie" id="pie"></footer>
+    <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+    <script src="js/productos.js"></script>
+    <script src="js/tienda.js"></script>
+    <script src="js/cabecera.js"></script>
+    <script src="js/cuenta.js"></script>
+</body>
+</html>

@@ -1,0 +1,724 @@
+html {
+    box-sizing: border-box;
+    font-size: 62.5%;
+}
+
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+
+/* 
+ROOT
+#0C447C → Azul oscuro (color principal).
+#378ADD → Azul medio (para elementos secundarios).
+#D85A30 → Naranja terracota (para botones).
+#0F172A → Negro azulado (textos principales).
+#475569 → Gris medio (texto secundario).
+#E2E8F0 → Gris claro (para fondos de las tarjetas).
+#FFFFFF → blanco (fondo principal).
+
+*/
+
+:root {
+    /* PALLETE COLOR */
+    --color-primary: #0C447C;
+    --color-secondary: #378ADD;
+    --color-button: #D85A30;
+    --color-secondary-text: #475569;
+    --color-primary-text: #0F172A;
+    --color-backgroud: #E2E8F0;
+    --color-white: #FFFFFF;
+
+    /* FONT FAMILY */
+    --font-family-primary: "Space Grotesk", sans-serif;
+    --font-family-secondary: "Inter", sans-serif;
+}
+
+body {
+    font-size: 1.6rem;
+    font-family: var(--font-family-secondary);
+}
+
+.container {
+    width: 100rem;
+    margin: 0 auto;
+}
+
+h1, h2, h3, p {
+    font-family: var(--font-family-primary);
+    margin: 0;
+}
+
+ul{
+    padding: 0;
+    margin: 0;
+}
+
+li{
+    list-style: none;
+}
+
+img {
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* HEADER */
+
+.header {
+    background-color: var(--color-primary);
+    padding: 4rem 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-logo {
+    text-decoration: none;
+    color: var(--color-white);
+    font-family: var(--font-family-secondary);
+}
+
+.header-logo span {
+    color: var(--color-secondary);
+}
+
+.header-text {
+    color: var(--color-white);
+}
+
+/* BUTTONS NAVEGATOR */
+
+.payment-header {
+    padding: 5rem 0;
+    border-bottom: .15rem solid var(--color-backgroud);
+}
+
+.payment-main-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+}
+
+.payment-button {
+    border: none;
+    background-color: var(--color-backgroud);
+    width: 25rem;
+    padding: 1rem 0;
+    color: var(--color-primary-text);
+    border-radius: .5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.active-button{
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.payment-button:hover{
+    cursor: pointer;
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    transition: background .2s linear;
+}
+
+/* PAYMENT SUMMARY */
+
+.payment-summary {
+    padding: 4rem 0;
+    display: grid;
+    grid-template-columns: 60% 40%;
+    grid-template-areas: 
+    "encabezado encabezado"
+    "producto compra"
+    ;
+    gap: 2rem;
+}
+
+.summary-header {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    grid-area: encabezado;
+
+}
+
+.summary-header h3 {
+    text-transform: uppercase;
+    font-size: 1.4rem;
+    font-weight: 400;
+    letter-spacing: .2rem;
+    color: var(--color-secondary-text);
+}
+
+.summary-header h2{
+    font-size: 3.5rem;
+    color: var(--color-primary);
+}
+
+.summary-header p {
+    font-size: 1.2rem;
+
+}
+
+/* summary-products */
+
+.summary-products {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 4rem 2rem;
+    margin-top: 4rem;
+    border: solid .15rem var(--color-backgroud);
+    border-radius: .5rem;
+    grid-area: producto;
+}
+
+.summary-product {
+    display: flex;
+    gap: 2rem;
+    border-bottom: solid .15rem var(--color-backgroud);
+}
+
+.summary-product:last-of-type {
+    border-bottom: none;
+}
+
+
+.summary-product-image {
+    width: 15rem;
+}
+
+.summary-product-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    font-size: 1.3rem;
+    color: var(--color-secondary-text);
+}
+
+.summary-product-info :last-child {
+    color: var(--color-primary-text);
+    font-weight: 700;
+}
+
+.summary-product-info h3 {
+    font-size: 1.5rem;
+}
+
+/* SUMARY DELIVERY */
+
+.summary-delivery {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    border: solid .15rem var(--color-backgroud);
+    border-radius: .5rem;
+    padding: 4rem 2rem ;
+}
+
+.summary-delivery-title {
+    display: flex;
+    justify-content: space-between;
+}
+
+.summary-delivery-title a {
+    color: var(--color-primary);
+    text-decoration: underline;
+}
+
+.summary-delivery-title a:hover {
+    color: var(--color-secondary);
+}
+
+.summary-delivery-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.summary-delivery-info-customer {
+    font-weight: 600;
+}
+
+.summary-delivery-info :nth-last-child(-n+3) {
+    color: var(--color-secondary-text);
+    font-size: 1.3rem;
+}
+
+.summary-delivery-info-delivery{
+    display: flex;
+    gap: 1rem;
+}
+
+/* SUMMARY BUYS */
+
+.summary-buys {
+    background-color: var(--color-backgroud);
+    padding: 4rem 2rem;
+    margin-top: 4rem;
+    border-radius: .5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;grid-area: compra;
+}
+
+.summary-buys-parcial {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding-bottom: 2rem;
+}
+
+.summary-buys-parcial > p {
+    display: flex;
+    justify-content: space-between;
+}
+
+.summary-buys-total {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.summary-buys-total :first-child {
+    display: flex;
+    justify-content: space-between;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.summary-buys-total :first-child > span {
+    font-size: 2.5rem;
+}
+
+.summary-buys-total button {
+    background-color: var(--color-button);
+    border: none;
+    display: flex;
+    gap: 1rem;
+    color: var(--color-white);
+    padding: 2rem;
+    justify-content: center;
+}
+
+.summary-buys-total button:hover {
+    background-color: #e88767;
+}
+
+
+/* FOOTER */
+
+.footer{
+    padding: 5rem 0;
+    border-top: .1rem solid var(--color-backgroud);
+}
+
+.footer-copy {
+    color: var(--color-secondary-text);
+    font-size: 1.3rem;
+}
+
+/* =========================================================
+   AGREGADOS: pasos 4.1 datos y envío, 4.2 pago, 4.3 confirmación
+   (mismas variables, unidades rem y estilo de la página original)
+   ========================================================= */
+
+/* --- Navegador de pasos con 4 botones --- */
+.payment-main-buttons {
+    gap: 2rem;
+}
+
+.payment-button {
+    width: 22rem;
+    text-decoration: none;
+    font-family: var(--font-family-primary);
+    font-size: 1.5rem;
+}
+
+.done-button {
+    background-color: #cfe1f6;
+    color: var(--color-primary);
+}
+
+span.payment-button:hover {
+    cursor: default;
+    background-color: var(--color-backgroud);
+    color: var(--color-primary-text);
+}
+
+/* --- Productos sin foto --- */
+.summary-product-noimage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 12rem;
+    background-color: var(--color-backgroud);
+    color: var(--color-secondary-text);
+    font-size: 1.3rem;
+}
+
+.summary-product-image img {
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.summary-product {
+    padding-bottom: 2rem;
+}
+
+.summary-product-info p:nth-child(2) {
+    max-width: 40rem;
+}
+
+/* --- Enlaces secundarios --- */
+.summary-link {
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    color: var(--color-primary);
+    font-size: 1.4rem;
+    text-decoration: underline;
+}
+
+.summary-link:hover {
+    color: var(--color-secondary);
+}
+
+.summary-link .material-icons {
+    font-size: 1.8rem;
+}
+
+.payment-empty {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2rem 0;
+}
+
+.payment-empty a {
+    color: var(--color-primary);
+    text-decoration: underline;
+}
+
+.summary-buys-total button:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+.summary-buys-total button:not(:disabled):hover {
+    cursor: pointer;
+}
+
+.summary-buys-parcial small {
+    color: var(--color-secondary-text);
+}
+
+/* --- Formularios --- */
+.payment-form {
+    gap: 1.6rem;
+}
+
+.payment-form .summary-products-title {
+    margin-top: 1rem;
+    padding-bottom: .8rem;
+    border-bottom: .15rem solid var(--color-backgroud);
+}
+
+.payment-form .summary-products-title:first-child {
+    margin-top: 0;
+}
+
+.payment-field {
+    display: flex;
+    flex-direction: column;
+    gap: .6rem;
+    min-width: 0;
+}
+
+.payment-field-half {
+    max-width: 50%;
+}
+
+.payment-field label,
+.payment-coupon label {
+    font-family: var(--font-family-primary);
+    font-size: 1.3rem;
+    color: var(--color-secondary-text);
+}
+
+.payment-field input,
+.payment-field select,
+.payment-coupon input {
+    padding: 1.2rem 1.4rem;
+    border: .15rem solid var(--color-backgroud);
+    border-radius: .5rem;
+    background-color: var(--color-white);
+    font-family: var(--font-family-secondary);
+    font-size: 1.5rem;
+    color: var(--color-primary-text);
+}
+
+.payment-field input:focus,
+.payment-field select:focus,
+.payment-coupon input:focus {
+    outline: none;
+    border-color: var(--color-secondary);
+}
+
+.payment-field select:disabled {
+    background-color: #f5f7fa;
+    color: var(--color-secondary-text);
+}
+
+.payment-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.6rem;
+}
+
+.payment-row-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.payment-check {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    font-size: 1.4rem;
+    color: var(--color-secondary-text);
+}
+
+.payment-check input {
+    margin-top: .3rem;
+    accent-color: var(--color-primary);
+}
+
+.payment-check a,
+.footer-links a {
+    color: var(--color-primary);
+    text-decoration: underline;
+}
+
+.payment-note {
+    font-size: 1.3rem;
+    color: var(--color-secondary-text);
+}
+
+.campo-error {
+    color: #b42318;
+    font-size: 1.2rem;
+}
+
+.campo-error:empty {
+    display: none;
+}
+
+[aria-invalid="true"] {
+    border-color: #b42318 !important;
+}
+
+/* --- Métodos de pago --- */
+.payment-option {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    padding: 1.6rem 2rem;
+    border: .15rem solid var(--color-backgroud);
+    border-radius: .5rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: border-color .2s linear;
+}
+
+.payment-option input {
+    accent-color: var(--color-primary);
+}
+
+.payment-option-active {
+    border-color: var(--color-primary);
+    background-color: #f3f8fd;
+}
+
+.payment-brands {
+    margin-left: auto;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--color-secondary-text);
+}
+
+.payment-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+    padding: 0 0 1rem 1rem;
+}
+
+.payment-lock {
+    font-size: 1.4rem;
+    vertical-align: middle;
+}
+
+/* --- Código de descuento --- */
+.payment-coupon {
+    display: flex;
+    flex-direction: column;
+    gap: .8rem;
+}
+
+.payment-coupon div {
+    display: flex;
+    gap: 1rem;
+}
+
+.payment-coupon input {
+    flex: 1;
+    min-width: 0;
+    text-transform: uppercase;
+}
+
+.payment-coupon button {
+    padding: 0 2rem;
+    border: none;
+    border-radius: .5rem;
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    cursor: pointer;
+}
+
+.payment-coupon button:hover {
+    background-color: var(--color-secondary);
+}
+
+.summary-ok {
+    color: #1e7a3e;
+    font-size: 1.3rem;
+}
+
+.summary-error {
+    color: #b42318;
+    font-size: 1.3rem;
+}
+
+/* --- Confirmación --- */
+.payment-success .material-icons {
+    font-size: 6rem;
+    color: #1e7a3e;
+}
+
+.payment-success p {
+    font-size: 1.5rem;
+}
+
+.payment-button-link {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    padding: 2rem;
+    background-color: var(--color-button);
+    color: var(--color-white);
+    text-decoration: none;
+}
+
+.payment-button-link:hover {
+    background-color: #e88767;
+}
+
+/* --- Footer con páginas informativas --- */
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 2.4rem;
+    margin-bottom: 2rem;
+    font-size: 1.3rem;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+@media (max-width: 1040px) {
+    .container {
+        width: auto;
+        margin: 0 2rem;
+    }
+
+    .payment-main-buttons {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    .payment-button {
+        width: 20rem;
+    }
+}
+
+@media (max-width: 760px) {
+    .header-content {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+
+    .payment-summary {
+        grid-template-columns: 100%;
+        grid-template-areas:
+        "encabezado"
+        "producto"
+        "compra";
+    }
+
+    .summary-products,
+    .summary-buys {
+        margin-top: 0;
+    }
+
+    .payment-button {
+        width: calc(50% - .5rem);
+        font-size: 1.3rem;
+    }
+
+    .payment-row,
+    .payment-row-3 {
+        grid-template-columns: 1fr;
+    }
+
+    .payment-field-half {
+        max-width: none;
+    }
+
+    .summary-product-image {
+        width: 10rem;
+        flex-shrink: 0;
+    }
+}
+
+/* Los elementos ocultos con el atributo hidden no se muestran */
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 760px) {
+    .payment-main-buttons {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .payment-button {
+        width: auto;
+        gap: .6rem;
+        padding: 1.2rem .8rem;
+    }
+
+    .payment-button .material-icons {
+        display: none;
+    }
+}

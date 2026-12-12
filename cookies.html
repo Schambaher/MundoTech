@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Uso de cookies y almacenamiento local en Mundo Tech.">
+    <title>Cookies | Mundo Tech</title>
+
+    <link rel="icon" type="image/png" href="imagenes/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" type="text/css" href="css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="css/productos.css">
+    <link rel="stylesheet" type="text/css" href="css/paginas.css">
+    <link rel="stylesheet" type="text/css" href="css/navbar.css">
+</head>
+<body>
+    <!-- ===== NAVBAR DEL PROYECTO (une todas las páginas) ===== -->
+    <nav class="mt-navbar" aria-label="Secciones de Mundo Tech">
+        <div class="mt-navbar__contenido">
+            <a class="mt-navbar__marca" href="index.html">Mund<span class="mt-navbar__punto"></span><span class="mt-navbar__tech">Tech</span></a>
+            <ul class="mt-navbar__lista">
+            <li><a class="mt-navbar__enlace" href="index.html">Inicio</a></li>
+            <li><a class="mt-navbar__enlace" href="categorias.html">Categorías</a></li>
+            <li><a class="mt-navbar__enlace" href="productos.html">Productos</a></li>
+            <li><a class="mt-navbar__enlace" href="carrito.html">Carrito</a></li>
+            <li><a class="mt-navbar__enlace" href="pasarela-pagos.html">Pasarela de pago</a></li>
+            <li><a class="mt-navbar__enlace" href="login.html">Mi cuenta</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- =================== HEADER GLOBAL (lo dibuja js/cabecera.js) =================== -->
+    <header class="cabecera" id="cabecera"></header>
+
+    <main class="contenedor info">
+        <nav class="migas" aria-label="Ruta de navegación">
+            <ol>
+                <li><a href="index.html">Inicio</a></li>
+                <li>Información</li>
+                <li>Cookies</li>
+            </ol>
+        </nav>
+
+        <aside class="bloque info-menu" aria-label="Páginas informativas">
+            <h2 class="bloque-titulo">Información</h2>
+            <nav>
+                <ul>
+                    <li><a href="reembolso.html"><i class="fas fa-undo-alt"></i> Política de reembolso</a></li>
+                    <li><a href="envio.html"><i class="fas fa-truck"></i> Envío</a></li>
+                    <li><a href="privacidad.html"><i class="fas fa-user-shield"></i> Política de privacidad</a></li>
+                    <li><a href="terminos.html"><i class="fas fa-file-contract"></i> Términos del servicio</a></li>
+                    <li><a href="contacto.html"><i class="fas fa-headset"></i> Contacto</a></li>
+                    <li><a href="cookies.html" aria-current="page"><i class="fas fa-cookie-bite"></i> Cookies</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <article class="info-contenido">
+            <h1>Cookies</h1>
+            <p class="info-actualizado">Última actualización: noviembre de 2026</p>
+
+            <p>Usamos cookies y el almacenamiento local de tu navegador para que la tienda funcione y recuerde tus preferencias.</p>
+
+            <h2>1. ¿Qué guardamos en tu navegador?</h2>
+            <table class="tabla-info">
+                <thead>
+                    <tr><th scope="col">Dato</th><th scope="col">Para qué sirve</th><th scope="col">Tipo</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Carrito de compras</td><td>Recordar los productos que agregaste</td><td>Necesaria</td></tr>
+                    <tr><td>Distrito de envío</td><td>Mostrar el tiempo de entrega correcto</td><td>Preferencia</td></tr>
+                    <tr><td>Sesión</td><td>Mantener tu cuenta iniciada</td><td>Necesaria</td></tr>
+                    <tr><td>Datos de envío</td><td>Completar el checkout más rápido</td><td>Preferencia</td></tr>
+                    <tr><td>Reseñas</td><td>Mostrar las opiniones que escribiste</td><td>Preferencia</td></tr>
+                </tbody>
+            </table>
+
+            <h2>2. Cookies de terceros</h2>
+            <p>Algunas páginas cargan servicios externos, como Google Fonts (tipografías) y Google Maps (mapa de contacto), que pueden usar sus propias cookies.</p>
+
+            <h2>3. ¿Cómo borrarlas?</h2>
+            <p>Puedes borrar los datos guardados desde la configuración de tu navegador o con el siguiente botón. Se vaciará tu carrito y se cerrará tu sesión.</p>
+            <button type="button" class="btn btn-borde" id="btn-borrar-datos"><i class="fas fa-trash-alt"></i> Borrar mis datos de este navegador</button>
+
+        </article>
+    </main>
+
+    <footer class="pie" id="pie"></footer>
+    <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+    <script src="js/productos.js"></script>
+    <script src="js/tienda.js"></script>
+    <script src="js/cabecera.js"></script>
+    <script src="js/contacto.js"></script>
+</body>
+</html>

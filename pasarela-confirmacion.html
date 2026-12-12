@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- font family css -->
+    <!-- INTER -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <!-- SPACE GROTESK -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+
+    <!-- materialize icons -->
+     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- normalize.css -->
+    <link rel="stylesheet"  href="css/normalize.css">
+
+    <!-- styles.css -->
+    <link rel="stylesheet" href="css/pasarela.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="icon" type="image/png" href="imagenes/favicon.png">
+
+    <title>Pedido confirmado | Mundo Tech</title>
+</head>
+<body data-pagina="confirmacion">
+    <!-- ===== NAVBAR DEL PROYECTO (une todas las páginas) ===== -->
+    <nav class="mt-navbar" aria-label="Secciones de Mundo Tech">
+        <div class="mt-navbar__contenido">
+            <a class="mt-navbar__marca" href="index.html">Mund<span class="mt-navbar__punto"></span><span class="mt-navbar__tech">Tech</span></a>
+            <ul class="mt-navbar__lista">
+            <li><a class="mt-navbar__enlace" href="index.html">Inicio</a></li>
+            <li><a class="mt-navbar__enlace" href="categorias.html">Categorías</a></li>
+            <li><a class="mt-navbar__enlace" href="productos.html">Productos</a></li>
+            <li><a class="mt-navbar__enlace" href="carrito.html">Carrito</a></li>
+            <li><a class="mt-navbar__enlace mt-navbar__enlace--activo" href="pasarela-pagos.html" aria-current="page">Pasarela de pago</a></li>
+            <li><a class="mt-navbar__enlace" href="login.html">Mi cuenta</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="header">
+        <div class="header-content container">
+            <a class="header-logo" href="index.html">
+                <h1>Mundo <span>Tech</span></h1>
+            </a>
+            <p class="header-text">Checkout · Tecnología a un paso de ti</p>
+        </div>
+    </header>
+
+    <main class="payment container">
+
+        <div class="payment-header">
+            <nav class="payment-main" aria-label="Pasos de la compra">
+                <ul class="payment-main-buttons">
+                    <li class="payment-main-button">
+                        <a class="payment-button done-button" href="pasarela-pagos.html">1. resumen <i class="material-icons">arrow_forward</i></a>
+                    </li>
+                    <li class="payment-main-button">
+                        <a class="payment-button done-button" href="pasarela-datos.html">2. datos y envío <i class="material-icons">arrow_forward</i></a>
+                    </li>
+                    <li class="payment-main-button">
+                        <a class="payment-button done-button" href="pasarela-pago.html">3. pago <i class="material-icons">arrow_forward</i></a>
+                    </li>
+                    <li class="payment-main-button">
+                        <a class="payment-button active-button" href="pasarela-confirmacion.html" aria-current="step">4. confirmación <i class="material-icons">arrow_forward</i></a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+
+
+        <div class="payment-summary" id="confirmacion">
+
+            <div class="summary-header payment-success">
+                <i class="material-icons">check_circle</i>
+                <h3>checkout / confirmación</h3>
+                <h2>¡gracias! tu pedido está confirmado</h2>
+                <p>pedido <strong id="pedido-numero"></strong> · enviamos el detalle a <strong id="pedido-correo"></strong></p>
+            </div>
+
+            <div class="summary-products">
+                <h2 class="summary-products-title">Tus productos</h2>
+                <div id="pedido-productos"></div>
+            </div>
+
+            <div class="summary-delivery">
+                <h2 class="summary-delivery-title">Entrega y pago</h2>
+                <div class="summary-delivery-info">
+                    <p class="summary-delivery-info-customer" id="pedido-nombre"></p>
+                    <p class="summary-delivery-info-adress" id="pedido-direccion"></p>
+                    <p id="pedido-pago"></p>
+                    <p id="pedido-comprobante"></p>
+                    <p class="summary-delivery-info-delivery">
+                        <i class="material-icons">directions_car</i>
+                        <span id="pedido-entrega"></span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="summary-buys">
+                <h2 class="summary-buys-title">Total pagado</h2>
+                <div class="summary-buys-parcial">
+                    <p>Producto: <span id="pedido-subtotal"></span></p>
+                    <p>Descuento: <span id="pedido-descuento"></span></p>
+                    <p>Envio: <span id="pedido-envio"></span></p>
+                </div>
+                <div class="summary-buys-total">
+                    <p>total: <span id="pedido-total"></span></p>
+                    <p id="pedido-igv"></p>
+                    <a class="payment-button-link" href="productos.html">Seguir comprando
+                        <i class="material-icons">arrow_forward</i>
+                    </a>
+                </div>
+                <a class="summary-link" href="index.html">Volver al inicio</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <ul class="footer-links">
+                <li><a href="reembolso.html">Política de reembolso</a></li>
+                <li><a href="envio.html">Envío</a></li>
+                <li><a href="privacidad.html">Política de privacidad</a></li>
+                <li><a href="terminos.html">Términos del servicio</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="cookies.html">Cookies</a></li>
+            </ul>
+            <p class="footer-copy">Mundo Tech <span>tecnologia que va contigo</span></p>
+        </div>
+    </footer>
+
+    <script src="js/productos.js"></script>
+    <script src="js/tienda.js"></script>
+    <script src="js/pasarela.js"></script>
+</body>
+</html>

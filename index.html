@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mundo Tech: tecnología original de marcas reconocidas, con asesoría personalizada y envío a todo Lima.">
+
+    <!-- font family css -->
+    <!-- INTER -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <!-- SPACE GROTESK -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+
+    <!-- materialize icons -->
+     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- NORMALIZE.CSS -->
+    <link rel="stylesheet" href="css/normalize.css">
+
+    <!-- STYLES.CSS -->
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="icon" type="image/png" href="imagenes/favicon.png">
+
+    <title>Mundo Tech</title>
+</head>
+<body>
+    <!-- ===== NAVBAR DEL PROYECTO (une todas las páginas) ===== -->
+    <nav class="mt-navbar" aria-label="Secciones de Mundo Tech">
+        <div class="mt-navbar__contenido">
+            <a class="mt-navbar__marca" href="index.html">Mund<span class="mt-navbar__punto"></span><span class="mt-navbar__tech">Tech</span></a>
+            <ul class="mt-navbar__lista">
+            <li><a class="mt-navbar__enlace mt-navbar__enlace--activo" href="index.html" aria-current="page">Inicio</a></li>
+            <li><a class="mt-navbar__enlace" href="categorias.html">Categorías</a></li>
+            <li><a class="mt-navbar__enlace" href="productos.html">Productos</a></li>
+            <li><a class="mt-navbar__enlace" href="carrito.html">Carrito</a></li>
+            <li><a class="mt-navbar__enlace" href="pasarela-pagos.html">Pasarela de pago</a></li>
+            <li><a class="mt-navbar__enlace" href="login.html">Mi cuenta</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="header container">
+        <div class="header-main">
+            <p class="header-logo"><a href="index.html" style="color: inherit;"><img class="header-logo-icon" src="imagenes/logo-icono.png" alt=""><span>Mundo</span> Tech</a></p>
+            <button class="button-header" onclick="location.href='categorias.html'">Categorias</button>
+            <form class="header-search" action="productos.html">
+                <input type="text" name="q" placeholder="Buscar productos..." aria-label="Buscar productos">
+            </form>
+            <nav class="header-nav">
+                <p><a href="login.html" id="enlace-ingresar">Ingresar</a></p>
+                <p><a href="registro.html">Crear Cuenta</a></p>
+                <p><a href="carrito.html">Carrito (<span id="contador-carrito">0</span>)</a></p>
+            </nav>
+        </div>
+        <div class="header-categories">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html#cat=audio">Audio</a></li>
+                <li><a href="productos.html#cat=celulares">Celulares</a></li>
+                <li><a href="productos.html#cat=gamer">Gamer</a></li>
+                <li><a href="productos.html#cat=computadoras">Computadoras</a></li>
+                <li><a href="productos.html#cat=smart-home">Smart Home</a></li>
+                <li><a href="productos.html#cat=electrodomesticos">Electrodomesticos</a></li>
+            </ul>
+        </div>
+        <!-- Barra de dirección y marcas (brief: header global) -->
+        <div class="header-address">
+            <label for="select-distrito"><i class="material-icons">place</i> Enviar a:
+                <select id="select-distrito"></select>
+            </label>
+            <ul>
+                <li><a href="productos.html#marca=Apple">Apple</a></li>
+                <li><a href="productos.html#marca=Samsung">Samsung</a></li>
+                <li><a href="productos.html#marca=Sony">Sony</a></li>
+                <li><a href="productos.html#marca=Xiaomi">Xiaomi</a></li>
+                <li><a href="productos.html#marca=JBL">JBL</a></li>
+                <li><a href="productos.html#marca=Lenovo">Lenovo</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Banner principal (carrusel) -->
+    <section class="banner container" aria-roledescription="carrusel" aria-label="Productos destacados">
+        <div id="banner-slides"><!-- js/inicio.js --></div>
+        <footer class="banner-footer" id="banner-puntos"></footer>
+    </section>
+
+    <section class="better container">
+        <h2 class="better-title">Lo mejor de Mundo Tech</h2>
+        <div class="better-container" data-carrusel="mejores">
+            <!-- js/inicio.js -->
+        </div>
+    </section>
+
+    <section class="categories container">
+        <h2 class="favorite-categories">Categorias favoritas</h2>
+        <div class="categories-container" data-carrusel="categorias">
+            <!-- js/inicio.js -->
+        </div>
+    </section>
+
+    <section class="better container">
+        <h2 class="better-title">Lo más vendido</h2>
+        <div class="better-container" data-carrusel="vendidos">
+            <!-- js/inicio.js -->
+        </div>
+    </section>
+
+    <footer class="footer-home">
+        <div class="container">
+            <ul class="footer-links">
+                <li><a href="reembolso.html">Política de reembolso</a></li>
+                <li><a href="envio.html">Envío</a></li>
+                <li><a href="privacidad.html">Política de privacidad</a></li>
+                <li><a href="terminos.html">Términos del servicio</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="cookies.html">Cookies</a></li>
+            </ul>
+            <p class="footer-copy">Mundo Tech <span>tecnologia que va contigo</span></p>
+        </div>
+    </footer>
+
+    <script src="js/productos.js"></script>
+    <script src="js/tienda.js"></script>
+    <script src="js/inicio.js"></script>
+</body>
+</html>

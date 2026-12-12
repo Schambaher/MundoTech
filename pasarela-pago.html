@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- font family css -->
+    <!-- INTER -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <!-- SPACE GROTESK -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+
+    <!-- materialize icons -->
+     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- normalize.css -->
+    <link rel="stylesheet"  href="css/normalize.css">
+
+    <!-- styles.css -->
+    <link rel="stylesheet" href="css/pasarela.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="icon" type="image/png" href="imagenes/favicon.png">
+
+    <title>Pago | Pasarela de pagos</title>
+</head>
+<body data-pagina="pago">
+    <!-- ===== NAVBAR DEL PROYECTO (une todas las páginas) ===== -->
+    <nav class="mt-navbar" aria-label="Secciones de Mundo Tech">
+        <div class="mt-navbar__contenido">
+            <a class="mt-navbar__marca" href="index.html">Mund<span class="mt-navbar__punto"></span><span class="mt-navbar__tech">Tech</span></a>
+            <ul class="mt-navbar__lista">
+            <li><a class="mt-navbar__enlace" href="index.html">Inicio</a></li>
+            <li><a class="mt-navbar__enlace" href="categorias.html">Categorías</a></li>
+            <li><a class="mt-navbar__enlace" href="productos.html">Productos</a></li>
+            <li><a class="mt-navbar__enlace" href="carrito.html">Carrito</a></li>
+            <li><a class="mt-navbar__enlace mt-navbar__enlace--activo" href="pasarela-pagos.html" aria-current="page">Pasarela de pago</a></li>
+            <li><a class="mt-navbar__enlace" href="login.html">Mi cuenta</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="header">
+        <div class="header-content container">
+            <a class="header-logo" href="index.html">
+                <h1>Mundo <span>Tech</span></h1>
+            </a>
+            <p class="header-text">Checkout · Tecnología a un paso de ti</p>
+        </div>
+    </header>
+
+    <main class="payment container">
+
+        <div class="payment-header">
+            <nav class="payment-main" aria-label="Pasos de la compra">
+                <ul class="payment-main-buttons">
+                    <li class="payment-main-button">
+                        <a class="payment-button done-button" href="pasarela-pagos.html">1. resumen <i class="material-icons">arrow_forward</i></a>
+                    </li>
+                    <li class="payment-main-button">
+                        <a class="payment-button done-button" href="pasarela-datos.html">2. datos y envío <i class="material-icons">arrow_forward</i></a>
+                    </li>
+                    <li class="payment-main-button">
+                        <a class="payment-button active-button" href="pasarela-pago.html" aria-current="step">3. pago <i class="material-icons">arrow_forward</i></a>
+                    </li>
+                    <li class="payment-main-button">
+                        <span class="payment-button">4. confirmación <i class="material-icons">arrow_forward</i></span>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+
+
+        <div class="payment-summary">
+
+            <div class="summary-header">
+                <h3>checkout / pago</h3>
+                <h2>elige cómo quieres pagar</h2>
+                <p><i class="material-icons payment-lock">lock</i> todas las transacciones son seguras y están encriptadas</p>
+            </div>
+
+            <form class="summary-products payment-form" id="form-pago" novalidate>
+                <h2 class="summary-products-title">Método de pago</h2>
+
+                <label class="payment-option">
+                    <input type="radio" name="metodo" value="tarjeta" checked>
+                    <span>Tarjetas de crédito y débito</span>
+                    <span class="payment-brands">VISA · Mastercard · Amex</span>
+                </label>
+                <div class="payment-card" id="datos-tarjeta">
+                    <div class="payment-field">
+                        <label for="tarjeta-numero">Número de tarjeta</label>
+                        <input type="text" id="tarjeta-numero" inputmode="numeric" autocomplete="cc-number" placeholder="0000 0000 0000 0000">
+                    </div>
+                    <div class="payment-field">
+                        <label for="tarjeta-nombre">Nombre en la tarjeta</label>
+                        <input type="text" id="tarjeta-nombre" autocomplete="cc-name">
+                    </div>
+                    <div class="payment-row">
+                        <div class="payment-field">
+                            <label for="tarjeta-vence">Vencimiento (MM/AA)</label>
+                            <input type="text" id="tarjeta-vence" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/AA">
+                        </div>
+                        <div class="payment-field">
+                            <label for="tarjeta-cvv">CVV</label>
+                            <input type="password" id="tarjeta-cvv" inputmode="numeric" maxlength="4" autocomplete="cc-csc">
+                        </div>
+                    </div>
+                    <p class="payment-note">Demo académica: prueba con la tarjeta 4242 4242 4242 4242. No se realiza ningún cobro.</p>
+                </div>
+
+                <label class="payment-option">
+                    <input type="radio" name="metodo" value="paypal">
+                    <span>PayPal</span>
+                    <span class="payment-brands">Paga con tu cuenta PayPal</span>
+                </label>
+                <div class="payment-card" id="datos-paypal" hidden>
+                    <p class="payment-note">Al finalizar te llevaríamos a PayPal para autorizar el pago (simulado en esta demo).</p>
+                </div>
+
+                <h2 class="summary-products-title">Tipo de comprobante</h2>
+                <div class="payment-field payment-field-half">
+                    <label for="comprobante">Comprobante</label>
+                    <select id="comprobante">
+                        <option value="">Seleccione un tipo de comprobante</option>
+                        <option value="boleta">Boleta electrónica</option>
+                        <option value="factura">Factura electrónica</option>
+                    </select>
+                </div>
+                <div class="payment-row" id="datos-factura" hidden>
+                    <div class="payment-field">
+                        <label for="ruc">RUC</label>
+                        <input type="text" id="ruc" inputmode="numeric" maxlength="11">
+                    </div>
+                    <div class="payment-field">
+                        <label for="razon-social">Razón social</label>
+                        <input type="text" id="razon-social">
+                    </div>
+                </div>
+
+                <label class="payment-check"><input type="checkbox" id="acepto"> Acepto los <a href="terminos.html" target="_blank">términos y condiciones</a> y las <a href="reembolso.html" target="_blank">políticas de garantía</a></label>
+            </form>
+
+            <div class="summary-buys">
+                <h2 class="summary-buys-title">Total de tu compra</h2>
+                <div class="payment-coupon">
+                    <label for="cupon">Código de descuento</label>
+                    <div>
+                        <input type="text" id="cupon" placeholder="Ej.: MUNDOTECH10" autocomplete="off">
+                        <button type="button" id="btn-cupon">aplicar</button>
+                    </div>
+                    <small id="mensaje-cupon"></small>
+                </div>
+                <div class="summary-buys-parcial">
+                    <p>Producto: <span id="total-productos">S/ 0.00</span></p>
+                    <p id="fila-descuento" hidden><span>Descuento <small id="nombre-cupon"></small>:</span> <span id="total-descuento"></span></p>
+                    <p>Envio: <span id="total-envio">-</span></p>
+                </div>
+
+                <div class="summary-buys-total">
+                    <p>total: <span id="total-final">S/ 0.00</span></p>
+                    <p id="total-igv">Impuestos incluidos</p>
+                    <button id="btn-finalizar" type="button">Finalizar compra
+                        <i class="material-icons">check</i>
+                    </button>
+                </div>
+                <a class="summary-link" href="pasarela-datos.html"><i class="material-icons">arrow_back</i> Volver a datos y envío</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <ul class="footer-links">
+                <li><a href="reembolso.html">Política de reembolso</a></li>
+                <li><a href="envio.html">Envío</a></li>
+                <li><a href="privacidad.html">Política de privacidad</a></li>
+                <li><a href="terminos.html">Términos del servicio</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="cookies.html">Cookies</a></li>
+            </ul>
+            <p class="footer-copy">Mundo Tech <span>tecnologia que va contigo</span></p>
+        </div>
+    </footer>
+
+    <script src="js/productos.js"></script>
+    <script src="js/tienda.js"></script>
+    <script src="js/pasarela.js"></script>
+</body>
+</html>

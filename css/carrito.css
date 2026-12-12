@@ -1,0 +1,279 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+}
+img{
+    width:  15%;
+}
+
+
+body{
+    background-color: #CBF2CA;
+
+}
+.encabezado{
+
+    width: 90%;
+
+    margin: 40px auto;
+    
+
+}
+
+.header1{
+    display: flex;
+    align-items: center;
+    
+    
+    
+}
+
+.pasos{
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    font-size: 14px;
+    width: 100%;
+   
+    
+    
+}
+
+.paso{
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    margin-left: 200px;
+    
+
+}
+
+h2{
+    margin-bottom: 30px;
+}
+
+.main_carrito{
+    display: flex;
+    gap: 20px;
+    width: 80%;
+    margin: auto;
+    gap: 25px;
+    align-items: flex-start;
+}
+
+.section_carrito{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+
+    
+}
+
+.article_carrito{
+    display: flex;
+    align-items: center;
+    width: 85%;
+    padding: 20px;
+    gap: 20px;
+    background-color: white;
+}
+
+.seccion_cantidad{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-left: auto;
+}
+
+.resumen_pedido{
+
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    gap: 15px;
+   
+    
+
+
+
+}
+
+.circulo{
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+/* =========================================================
+   Agregados para el carrito dinámico (se mantiene el diseño)
+   ========================================================= */
+
+/* El logo y las fotos ahora son enlaces: mantienen el 15 % */
+.logo_carrito,
+.foto_carrito{
+    width: 15%;
+    flex-shrink: 0;
+}
+
+.logo_carrito img,
+.foto_carrito img{
+    width: 100%;
+}
+
+.foto_carrito img{
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    background-color: white;
+}
+
+.sin_foto{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 1 / 1;
+    background-color: #eeeeee;
+    font-size: 12px;
+}
+
+.seccion_producto h3 a{
+    color: black;
+}
+
+/* precio anterior tachado */
+.seccion_producto p span + span{
+    margin-left: 8px;
+    color: #666666;
+    text-decoration: line-through;
+}
+
+.pasos.activo .circulo{
+    background-color: #0C447C;
+}
+
+.importe{
+    font-size: 15px;
+}
+
+.cantidad button:disabled{
+    opacity: 0.4;
+}
+
+.carrito_vacio a{
+    color: #0C447C;
+    text-decoration: underline;
+}
+
+/* Código de descuento */
+.codigo_descuento{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.codigo_descuento div{
+    display: flex;
+    gap: 8px;
+}
+
+.codigo_descuento input{
+    flex: 1;
+    padding: 6px 8px;
+    border: 1px solid #999999;
+    text-transform: uppercase;
+}
+
+.codigo_descuento small.ok{
+    color: #1E7A3E;
+}
+
+.codigo_descuento small.error{
+    color: #B42318;
+}
+
+.resumen_pedido > div{
+    display: flex;
+    justify-content: space-between;
+}
+
+.total_carrito{
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.resumen_pedido button{
+    padding: 4px;
+    cursor: pointer;
+}
+
+.resumen_pedido button:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.seguir_comprando{
+    color: #0C447C;
+    text-align: center;
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 800px){
+    .paso{
+        margin-left: 20px;
+    }
+
+    .main_carrito{
+        flex-direction: column;
+        width: 92%;
+    }
+
+    .section_carrito,
+    .resumen_pedido{
+        width: 100%;
+    }
+
+    .article_carrito{
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .logo_carrito{
+        width: 30%;
+    }
+
+    .foto_carrito{
+        width: 22%;
+    }
+}
+
+/* Los elementos ocultos con el atributo hidden no se muestran */
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 800px){
+    .header1{
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .paso{
+        margin-left: 0;
+        gap: 15px;
+    }
+
+    .main_carrito,
+    .main_carrito *{
+        box-sizing: border-box;
+    }
+
+    .resumen_pedido{
+        padding: 20px 0;
+    }
+}

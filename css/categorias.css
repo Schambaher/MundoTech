@@ -1,0 +1,418 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    background-color: azure;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+img{
+    display: block;
+    max-width: 100%;
+}
+
+header input{
+    width: 320px;
+    max-width: 100%;
+    padding: 6px 14px;
+    border: 1px solid gray;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0  20px;
+    align-items: flex-start;
+}
+
+header, footer{
+    width: 100%;
+}
+
+article {
+    width: 230px;
+    margin-top: 20px;
+    margin-right: 15px;
+}
+
+article section{
+    border: 1px solid black;
+    margin-bottom: 12px;
+}
+
+article h2{
+    background: red;
+    color: white;
+    font-size: 15px;
+    padding: 5px 8px;
+}
+
+#categorias h2{
+    text-transform: uppercase;
+}
+
+#categorias li{
+    border-bottom: 1px solid grey;
+}
+
+#categorias ul{
+    list-style: none;
+}
+
+#categorias a{
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 8px;
+    font-size: 12px;
+}
+
+#publicidad{
+    padding: 10px;
+    text-align: center;
+}
+
+#publicidad img{
+    margin: 0 auto;
+    height: 90px;
+    width: auto;
+}
+
+.servicio{
+    display: flex;
+    align-items: center;
+    padding: 6px 8px;
+}
+
+.servicio img{
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+}
+
+.servicio h3{
+    font-size: 13px;
+    font-weight: normal;
+}
+
+#noticias img{
+    margin: 8px auto;
+    height: 100px;
+    width: auto;
+}
+
+#noticias p{
+    text-align: center;
+    font-size: 13px;
+    padding: 0 8px 8px;
+}
+
+#iconos{
+    display: flex;
+    align-items: center;
+}
+
+#iconos img{
+    width: 20px;
+}
+
+#iconos p{
+    font-size: 12px;
+    margin: 0 12px 0 6px;
+}
+
+#menu {
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    padding: 9px 0;
+}
+
+#menu a{
+    flex-grow: 1;
+    flex-shrink: 1;
+    text-align: center;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+
+.header img{
+    flex: 1;
+    width: 100px;
+    margin: 0 20px;
+}
+
+.header form{
+    flex:1;
+    text-align: center;
+    margin: 0 20px;
+}
+
+aside {
+    flex: 1;
+    min-width: 0;
+    margin-top: 20px;
+}
+
+#banner {
+    position: relative;
+    border: 1px solid black;
+    margin-bottom: 10px;
+    height: 120px;
+}
+
+#banner img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#banner h1{
+    position: absolute;
+    left: 8px;
+    bottom: 6px;
+    font-size: 20px;
+}
+
+#productos{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.producto {
+    display: flex;
+    flex-direction: column;
+    width: 23%;
+    margin: 1%;
+    border: 1px solid grey;
+    padding: 6px;    
+}
+
+.producto img {
+    width: 100%;
+    height: 90px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.producto h3{
+    flex-grow: 1;
+    font-size: 12px;
+    font-weight: normal;
+    margin: 6px 0;
+}
+
+.stock{
+    font-size: 12px;
+    margin-bottom: 6px;
+}
+
+.precio {
+    font-size: 12px;
+    color: red;
+}
+
+#paginas{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin: 12px 0 30px;
+}
+
+#paginas a{
+    border: 1px solid grey;
+    padding: 1px 7px;
+    font-size: 11px;
+    margin: 0 2px;
+}
+
+#filtros {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid grey;
+    padding: 5px 8px;
+    margin-bottom: 10px;
+    font-size: 11px;
+}
+
+#filtros div{
+    display: flex;
+    align-items: center;
+}
+
+#filtros button{
+    margin: 0 4px;
+    font-size: 11px;
+}
+
+#filtros select{
+    margin: 0 4px;
+    font-size: 11px;
+}
+
+#filtros p{
+    margin: 0 4px;
+    font-size: 11px;
+}
+
+footer{
+    background-color: red;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 20px;
+}
+
+footer img{
+    height: 20px;
+    width: 20px;
+    margin: 0 10px;
+}
+
+
+
+/* =========================================================
+   Agregados para la versión dinámica (mismo diseño)
+   ========================================================= */
+
+/* Categoría y página actual */
+#categorias a.activo,
+.producto h3 a:hover{
+    color: red;
+    font-weight: bold;
+}
+
+#categorias .subcategoria a{
+    padding-left: 20px;
+    color: #444444;
+    font-size: 11px;
+}
+
+#paginas a.activo{
+    background-color: red;
+    border-color: red;
+    color: white;
+}
+
+/* Título del banner legible sobre la foto */
+#banner h1{
+    padding: 2px 10px;
+    background-color: rgba(255, 255, 255, 0.85);
+}
+
+.precio del{
+    margin-left: 4px;
+    color: gray;
+}
+
+.sin-foto{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90px;
+    background-color: #eeeeee;
+}
+
+#iconos p a:hover,
+.servicio h3 a:hover{
+    text-decoration: underline;
+}
+
+/* Contador del carrito */
+.carrito-icono{
+    position: relative;
+}
+
+#contador-carrito{
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    min-width: 16px;
+    padding: 0 4px;
+    border-radius: 8px;
+    background-color: red;
+    color: white;
+    font-size: 10px;
+    text-align: center;
+}
+
+footer a img{
+    margin: 0 10px;
+}
+
+/* Responsive */
+@media (max-width: 760px){
+    .header{
+        flex-wrap: wrap;
+    }
+
+    .header form{
+        order: 3;
+        flex: 1 1 100%;
+        margin: 10px 0 0;
+    }
+
+    #menu{
+        overflow-x: auto;
+        justify-content: flex-start;
+    }
+
+    #menu a{
+        flex: 0 0 auto;
+        padding: 0 12px;
+    }
+
+    article{
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .producto{
+        width: 48%;
+    }
+}
+
+/* Los elementos ocultos con el atributo hidden no se muestran */
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 760px){
+    aside{
+        flex: 1 1 100%;
+    }
+}
+
+/* En celular primero se ven los productos y luego el panel lateral */
+@media (max-width: 760px){
+    header{
+        order: -2;
+    }
+
+    aside{
+        order: -1;
+    }
+}

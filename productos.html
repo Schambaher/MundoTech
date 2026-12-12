@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo de productos de Mundo Tech: audio, celulares, gamer, computadoras, smart home y electrodomésticos originales con garantía y envío en Lima.">
+    <title>Productos | Mundo Tech</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="imagenes/favicon.png">
+
+    <!-- Tipografías del brief: Inter (general) y Space Grotesk (títulos) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Íconos web (Font Awesome local) y estilos propios -->
+    <link rel="stylesheet" type="text/css" href="css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="css/productos.css">
+    <link rel="stylesheet" type="text/css" href="css/navbar.css">
+</head>
+<body>
+
+    <!-- ===== NAVBAR DEL PROYECTO (une todas las páginas) ===== -->
+    <nav class="mt-navbar" aria-label="Secciones de Mundo Tech">
+        <div class="mt-navbar__contenido">
+            <a class="mt-navbar__marca" href="index.html">Mund<span class="mt-navbar__punto"></span><span class="mt-navbar__tech">Tech</span></a>
+            <ul class="mt-navbar__lista">
+            <li><a class="mt-navbar__enlace" href="index.html">Inicio</a></li>
+            <li><a class="mt-navbar__enlace" href="categorias.html">Categorías</a></li>
+            <li><a class="mt-navbar__enlace mt-navbar__enlace--activo" href="productos.html" aria-current="page">Productos</a></li>
+            <li><a class="mt-navbar__enlace" href="carrito.html">Carrito</a></li>
+            <li><a class="mt-navbar__enlace" href="pasarela-pagos.html">Pasarela de pago</a></li>
+            <li><a class="mt-navbar__enlace" href="login.html">Mi cuenta</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- =================== HEADER GLOBAL (lo dibuja js/cabecera.js) =================== -->
+    <header class="cabecera" id="cabecera"></header>
+
+    <!-- =================== CONTENIDO =================== -->
+    <main class="contenedor catalogo">
+
+        <!-- Migas de pan -->
+        <nav class="migas" aria-label="Ruta de navegación">
+            <ol id="migas"><!-- JS --></ol>
+        </nav>
+
+        <!-- Panel lateral: categorías y filtros -->
+        <aside class="panel-lateral" id="panel-lateral" aria-label="Categorías y filtros">
+            <div class="panel-cabecera-movil">
+                <h2>Filtrar productos</h2>
+                <button type="button" class="btn-cerrar" id="btn-cerrar-panel" aria-label="Cerrar filtros">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <section class="bloque">
+                <h2 class="bloque-titulo">Categorías</h2>
+                <ul class="arbol-categorias" id="arbol-categorias"><!-- JS --></ul>
+            </section>
+
+            <form class="bloque filtros" id="form-filtros">
+                <h2 class="bloque-titulo">Filtrar por</h2>
+
+                <fieldset class="filtro">
+                    <legend>Marca</legend>
+                    <div class="lista-marcas" id="filtro-marcas"><!-- JS --></div>
+                </fieldset>
+
+                <fieldset class="filtro">
+                    <legend>Precio (S/)</legend>
+                    <div class="rango-precio">
+                        <label>
+                            <span class="oculto">Precio mínimo</span>
+                            <input type="number" id="precio-min" min="0" step="1" placeholder="Mín.">
+                        </label>
+                        <span>—</span>
+                        <label>
+                            <span class="oculto">Precio máximo</span>
+                            <input type="number" id="precio-max" min="0" step="1" placeholder="Máx.">
+                        </label>
+                        <button type="submit" class="btn-aplicar" aria-label="Aplicar rango de precio">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </fieldset>
+
+                <fieldset class="filtro">
+                    <legend>Disponibilidad</legend>
+                    <label class="check">
+                        <input type="checkbox" id="solo-stock">
+                        <span>Solo con stock</span>
+                    </label>
+                    <label class="check">
+                        <input type="checkbox" id="solo-oferta">
+                        <span>En oferta</span>
+                    </label>
+                </fieldset>
+
+                <button type="button" class="btn-limpiar" id="btn-limpiar">
+                    <i class="fas fa-undo-alt"></i> Limpiar filtros
+                </button>
+            </form>
+        </aside>
+
+        <!-- Promoción, servicios y noticias -->
+        <aside class="panel-extras" aria-label="Promociones, servicios y noticias">
+            <section class="bloque promo" id="promo">
+                <span class="promo-etiqueta">Oferta destacada</span>
+                <div class="promo-icono"><img src="imagenes/productos/MT-026.jpg" alt="PlayStation 5 Slim"></div>
+                <h3>PlayStation 5 Slim</h3>
+                <p class="promo-precio"><del>S/ 2,899</del> <strong>S/ 2,599</strong></p>
+                <a class="btn btn-naranja" href="producto.html?id=MT-026">Adquiérelo ahora</a>
+                <small>Válido hasta agotar stock</small>
+            </section>
+
+            <section class="bloque">
+                <h2 class="bloque-titulo">Nuestros servicios</h2>
+                <ul class="servicios">
+                    <li><i class="fas fa-truck"></i><div><strong>Envíos a todo Lima</strong><span>Entrega en 24 a 48 horas</span></div></li>
+                    <li><i class="fas fa-shield-alt"></i><div><strong>Pago seguro</strong><span>Tarjetas, Yape y PayPal</span></div></li>
+                    <li><i class="fas fa-headset"></i><div><strong>Asesoría personalizada</strong><span>Te ayudamos a elegir</span></div></li>
+                    <li><i class="fas fa-certificate"></i><div><strong>Productos originales</strong><span>Garantía de marca</span></div></li>
+                </ul>
+            </section>
+
+            <section class="bloque">
+                <h2 class="bloque-titulo">Noticias</h2>
+                <ul class="noticias">
+                    <li>
+                        <span class="noticia-fecha">10 nov 2026</span>
+                        <a href="#cat=celulares&amp;sub=celulares">Llegaron los nuevos celulares: compara Galaxy S25, iPhone 16 y Redmi Note 14 Pro</a>
+                    </li>
+                    <li>
+                        <span class="noticia-fecha">05 nov 2026</span>
+                        <a href="#cat=gamer">Semana Gamer: consolas y periféricos con descuentos especiales</a>
+                    </li>
+                    <li>
+                        <span class="noticia-fecha">28 oct 2026</span>
+                        <a href="#cat=smart-home">Registra tu compra y gana un cupón de descuento para tu próxima compra</a>
+                    </li>
+                </ul>
+            </section>
+        </aside>
+
+        <!-- Resultados -->
+        <section class="resultados" id="resultados" aria-labelledby="titulo-categoria">
+
+            <!-- Banner de la categoría -->
+            <div class="banner-categoria" id="banner-categoria">
+                <div class="banner-texto">
+                    <span class="banner-etiqueta" id="banner-etiqueta">Tienda</span>
+                    <h1 id="titulo-categoria">Todos los productos</h1>
+                    <p id="descripcion-categoria">Tecnología original de marcas verificadas, con garantía y envío a todo Lima.</p>
+                </div>
+                <i class="fas fa-th-large banner-icono" id="banner-icono"></i>
+            </div>
+
+            <!-- Accesos rápidos a subcategorías -->
+            <ul class="chips-subcategorias" id="chips-subcategorias"><!-- JS --></ul>
+
+            <!-- Barra de filtrar y ordenar -->
+            <div class="barra-herramientas">
+                <button type="button" class="btn-filtrar" id="btn-filtrar" aria-controls="panel-lateral">
+                    <i class="fas fa-sliders-h"></i> Filtrar
+                </button>
+                <p class="total" id="total-productos" aria-live="polite">53 productos</p>
+                <label class="ordenar" for="select-orden">
+                    <span>Ordenar por:</span>
+                    <select id="select-orden">
+                        <option value="relevancia">Relevancia</option>
+                        <option value="precio-asc">Precio: menor a mayor</option>
+                        <option value="precio-desc">Precio: mayor a menor</option>
+                        <option value="descuento">Mayor descuento</option>
+                        <option value="nombre">Nombre: A - Z</option>
+                        <option value="stock">Mayor stock</option>
+                    </select>
+                </label>
+            </div>
+
+            <!-- Filtros activos -->
+            <ul class="filtros-activos" id="filtros-activos"><!-- JS --></ul>
+
+            <!-- Tarjetas de producto -->
+            <div class="grilla-productos" id="grilla-productos"><!-- JS --></div>
+
+            <!-- Sin resultados -->
+            <div class="sin-resultados" id="sin-resultados" hidden>
+                <i class="fas fa-search"></i>
+                <h2>No encontramos productos</h2>
+                <p>Prueba con otra palabra, revisa la ortografía o quita algunos filtros.</p>
+                <button type="button" class="btn btn-azul" id="btn-ver-todo">Ver todos los productos</button>
+            </div>
+
+            <!-- Paginación -->
+            <nav class="paginacion" id="paginacion" aria-label="Paginación"><!-- JS --></nav>
+        </section>
+    </main>
+
+    <!-- =================== FOOTER (lo dibuja js/cabecera.js) =================== -->
+    <footer class="pie" id="pie"></footer>
+
+    <!-- =================== VISTA RÁPIDA (modal) =================== -->
+    <div class="modal" id="modal" hidden>
+        <div class="modal-fondo" data-cerrar></div>
+        <div class="modal-caja" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+            <button type="button" class="btn-cerrar modal-cerrar" data-cerrar aria-label="Cerrar">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-contenido" id="modal-contenido"><!-- JS --></div>
+        </div>
+    </div>
+
+    <!-- Aviso (toast) -->
+    <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+    <!-- Fondo oscuro para el panel de filtros en celular -->
+    <div class="velo" id="velo"></div>
+
+    <script src="js/productos.js"></script>
+    <script src="js/tienda.js"></script>
+    <script src="js/cabecera.js"></script>
+    <script src="js/catalogo.js"></script>
+</body>
+</html>

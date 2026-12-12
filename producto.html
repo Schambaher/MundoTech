@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ficha de producto Mundo Tech: fotos, precio, stock, envío por distrito, ficha técnica, garantía y reseñas.">
+    <title>Producto | Mundo Tech</title>
+
+    <link rel="icon" type="image/png" href="imagenes/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" type="text/css" href="css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="css/productos.css">
+    <link rel="stylesheet" type="text/css" href="css/paginas.css">
+    <link rel="stylesheet" type="text/css" href="css/navbar.css">
+</head>
+<body>
+    <!-- ===== NAVBAR DEL PROYECTO (une todas las páginas) ===== -->
+    <nav class="mt-navbar" aria-label="Secciones de Mundo Tech">
+        <div class="mt-navbar__contenido">
+            <a class="mt-navbar__marca" href="index.html">Mund<span class="mt-navbar__punto"></span><span class="mt-navbar__tech">Tech</span></a>
+            <ul class="mt-navbar__lista">
+            <li><a class="mt-navbar__enlace" href="index.html">Inicio</a></li>
+            <li><a class="mt-navbar__enlace" href="categorias.html">Categorías</a></li>
+            <li><a class="mt-navbar__enlace mt-navbar__enlace--activo" href="productos.html" aria-current="page">Productos</a></li>
+            <li><a class="mt-navbar__enlace" href="carrito.html">Carrito</a></li>
+            <li><a class="mt-navbar__enlace" href="pasarela-pagos.html">Pasarela de pago</a></li>
+            <li><a class="mt-navbar__enlace" href="login.html">Mi cuenta</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- =================== HEADER GLOBAL (lo dibuja js/cabecera.js) =================== -->
+    <header class="cabecera" id="cabecera"></header>
+
+    <main class="contenedor detalle" id="detalle">
+        <nav class="migas" aria-label="Ruta de navegación">
+            <ol id="migas"></ol>
+        </nav>
+
+        <!-- 1. Datos principales y compra rápida + 2. Galería y confianza -->
+        <section class="detalle-principal">
+            <div class="galeria">
+                <div class="galeria-principal" id="galeria-principal" tabindex="0" aria-label="Foto del producto. Pasa el mouse para hacer zoom.">
+                    <span class="insignias" id="insignias"></span>
+                    <div class="galeria-media" id="galeria-media"></div>
+                    <button type="button" class="btn-ampliar" id="btn-ampliar" aria-label="Ver foto en pantalla completa">
+                        <i class="fas fa-expand"></i>
+                    </button>
+                </div>
+                <p class="galeria-ayuda"><i class="fas fa-search-plus"></i> Pasa el mouse sobre la foto para ver los detalles</p>
+            </div>
+
+            <div class="detalle-info">
+                <p class="detalle-marca">
+                    <span id="detalle-marca">Marca</span>
+                    <span class="verificada"><i class="fas fa-check-circle"></i> Marca verificada</span>
+                </p>
+                <h1 id="detalle-nombre">Producto</h1>
+                <p class="detalle-codigo" id="detalle-codigo"></p>
+                <a href="#resenas" class="detalle-rating" id="detalle-rating"></a>
+
+                <div class="detalle-precios" id="detalle-precios"></div>
+
+                <div class="variantes" id="variantes"></div>
+
+                <div class="detalle-stock" id="detalle-stock"></div>
+
+                <div class="detalle-envio">
+                    <label for="envio-distrito"><i class="fas fa-truck"></i> Envío a</label>
+                    <select id="envio-distrito"></select>
+                    <p id="envio-texto"></p>
+                </div>
+
+                <div class="cantidad" id="bloque-cantidad">
+                    <span>Cantidad</span>
+                    <div class="selector-cantidad">
+                        <button type="button" id="menos" aria-label="Quitar uno"><i class="fas fa-minus"></i></button>
+                        <output id="valor-cantidad">1</output>
+                        <button type="button" id="mas" aria-label="Agregar uno"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+
+                <div class="detalle-botones">
+                    <button type="button" class="btn btn-naranja" id="btn-comprar"><i class="fas fa-bolt"></i> Comprar ahora</button>
+                    <button type="button" class="btn btn-borde" id="btn-agregar"><i class="fas fa-cart-plus"></i> Agregar al carrito</button>
+                </div>
+
+                <ul class="detalle-confianza">
+                    <li><i class="fas fa-shield-alt"></i> Producto 100 % original</li>
+                    <li><i class="fas fa-lock"></i> Pago seguro</li>
+                    <li><i class="fas fa-undo-alt"></i> Cambios hasta 7 días</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 3. Ficha técnica y características -->
+        <section class="detalle-bloque" aria-labelledby="titulo-ficha">
+            <h2 id="titulo-ficha">Ficha técnica</h2>
+            <p class="detalle-descripcion" id="detalle-descripcion"></p>
+            <table class="tabla-ficha" id="tabla-ficha"></table>
+            <p class="nota">Especificaciones referenciales. Pueden variar según el lote o la versión del fabricante.</p>
+        </section>
+
+        <!-- 4. Soporte, opiniones y sugerencias -->
+        <section class="detalle-bloque garantia" aria-labelledby="titulo-garantia">
+            <div class="garantia-icono"><i class="fas fa-shield-alt"></i></div>
+            <div>
+                <h2 id="titulo-garantia">Garantía sin rodeos</h2>
+                <p id="garantia-texto"></p>
+                <ul class="garantia-contacto">
+                    <li><i class="far fa-envelope"></i> soporte@mundotech.example</li>
+                    <li><i class="fab fa-whatsapp"></i> WhatsApp +51 900 000 000</li>
+                    <li><i class="far fa-clock"></i> Lunes a sábado de 9:00 a 18:00</li>
+                </ul>
+                <a href="reembolso.html">Ver política de cambios y garantía <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </section>
+
+        <section class="detalle-bloque" id="resenas" aria-labelledby="titulo-resenas">
+            <h2 id="titulo-resenas">Opiniones de compradores</h2>
+            <div class="resenas">
+                <div class="resenas-resumen" id="resenas-resumen"></div>
+                <div>
+                    <ul class="resenas-lista" id="resenas-lista"></ul>
+
+                    <form class="form-resena" id="form-resena" novalidate>
+                        <h3>Escribe tu reseña</h3>
+                        <fieldset class="elegir-estrellas">
+                            <legend>Tu calificación</legend>
+                            <input type="radio" name="estrellas" id="e5" value="5" checked><label for="e5" title="5 estrellas"><i class="fas fa-star"></i></label>
+                            <input type="radio" name="estrellas" id="e4" value="4"><label for="e4" title="4 estrellas"><i class="fas fa-star"></i></label>
+                            <input type="radio" name="estrellas" id="e3" value="3"><label for="e3" title="3 estrellas"><i class="fas fa-star"></i></label>
+                            <input type="radio" name="estrellas" id="e2" value="2"><label for="e2" title="2 estrellas"><i class="fas fa-star"></i></label>
+                            <input type="radio" name="estrellas" id="e1" value="1"><label for="e1" title="1 estrella"><i class="fas fa-star"></i></label>
+                        </fieldset>
+                        <div class="campo">
+                            <label for="resena-nombre">Nombre</label>
+                            <input type="text" id="resena-nombre" maxlength="40" placeholder="Ej.: Ana R.">
+                        </div>
+                        <div class="campo">
+                            <label for="resena-texto">Comentario</label>
+                            <textarea id="resena-texto" rows="3" maxlength="400" placeholder="¿Qué te pareció el producto?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-azul">Publicar reseña</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="detalle-bloque relacionados" aria-labelledby="titulo-relacionados">
+            <h2 id="titulo-relacionados">Complementos útiles</h2>
+            <div class="grilla-productos" id="relacionados"></div>
+        </section>
+    </main>
+
+    <!-- Producto no encontrado -->
+    <main class="contenedor no-encontrado" id="no-encontrado" hidden>
+        <i class="fas fa-box-open"></i>
+        <h1>No encontramos este producto</h1>
+        <p>Puede que el enlace esté incompleto o que el producto ya no esté disponible.</p>
+        <a class="btn btn-azul" href="productos.html">Ver todos los productos</a>
+    </main>
+
+    <!-- Foto en pantalla completa -->
+    <div class="visor" id="visor" hidden>
+        <button type="button" class="btn-cerrar visor-cerrar" id="visor-cerrar" aria-label="Cerrar"><i class="fas fa-times"></i></button>
+        <img id="visor-img" alt="">
+    </div>
+
+    <footer class="pie" id="pie"></footer>
+    <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+    <script src="js/productos.js"></script>
+    <script src="js/fichas.js"></script>
+    <script src="js/tienda.js"></script>
+    <script src="js/cabecera.js"></script>
+    <script src="js/producto.js"></script>
+</body>
+</html>

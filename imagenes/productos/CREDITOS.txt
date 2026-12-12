@@ -1,0 +1,56 @@
+Fotos de productos obtenidas de Wikimedia Commons (licencias libres).
+Algunas son referenciales (modelo parecido de la misma marca o tipo de producto).
+MT-033 (HyperX Cloud II) no tiene foto libre: se muestra un ícono.
+
+MT-001	File:Sony-WH-1000XM3-kabellose-Bluetooth-Noise-Cancelling-Kopfhoerer.3.jpg	Autor: www.digitalpush.net	Licencia: CC BY 4.0	https://commons.wikimedia.org/wiki/File:Sony-WH-1000XM3-kabellose-Bluetooth-Noise-Cancelling-Kopfhoerer.3.jpg
+MT-002	File:JBL LIVE 650 BTNC (Over-Ear Noise Cancelling Headphone). (51127342181).jpg	Autor: MIKI Yoshihito from Sapporo City,Hokkaido., JAPAN	Licencia: CC BY 2.0	https://commons.wikimedia.org/wiki/File:JBL_LIVE_650_BTNC_(Over-Ear_Noise_Cancelling_Headphone)._(51127342181).jpg
+MT-003	File:AirPods Pro (2nd generation).jpg	Autor: Hajoon0102	Licencia: CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:AirPods_Pro_(2nd_generation).jpg
+MT-004	File:Shure MV7 microphone.jpg	Autor: Panos Sakalakis	Licencia: CC BY 2.0	https://commons.wikimedia.org/wiki/File:Shure_MV7_microphone.jpg
+MT-005	File:Rode Wireless Go II microphones.jpg	Autor: -stk	Licencia: CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Rode_Wireless_Go_II_microphones.jpg
+MT-006	File:GA100 Mic.png	Autor: 多多123	Licencia: CC BY 4.0	https://commons.wikimedia.org/wiki/File:GA100_Mic.png
+MT-007	File:Behringer Xenyx X1204USB (24768259517).jpg	Autor: deepsonic from Switzerland	Licencia: CC BY-SA 2.0	https://commons.wikimedia.org/wiki/File:Behringer_Xenyx_X1204USB_(24768259517).jpg
+MT-008	File:Głośnik JBL Flip 3.jpg	Autor: Przemek Pietrak	Licencia: CC BY-SA 3.0	https://commons.wikimedia.org/wiki/File:G%C5%82o%C5%9Bnik_JBL_Flip_3.jpg
+MT-009	File:JBL PartyBox 710.jpg	Autor: TaurusEmerald	Licencia: CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:JBL_PartyBox_710.jpg
+MT-010	File:Car radio speakers - Pioneer.jpg	Autor: KSC60	Licencia: CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Car_radio_speakers_-_Pioneer.jpg
+MT-011	File:第一手！Samsung Galaxy S25系列拿到了：5个升级！S Pen不支持蓝牙了？ (2160p 50fps VP9-96kbit AAC)-00.00.07.100.png	Autor: 可恩Ke En	Licencia: CC BY 3.0	https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_(2160p_50fps_VP9-96kbit_AAC)-00.00.07.100.png
+MT-012	File:IPhone 16 Ultramarine Rear.png	Autor: Padgriffin	Licencia: CC BY 4.0	https://commons.wikimedia.org/wiki/File:IPhone_16_Ultramarine_Rear.png
+MT-013	File:Xiaomi Redmi Note 10 Pro.jpg	Autor: Petar Milošević	Licencia: CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Xiaomi_Redmi_Note_10_Pro.jpg
+MT-014	File:Formats de cartes SIM.jpg	Autor: Bidouille82	Licencia: CC BY-SA 3.0	https://commons.wikimedia.org/wiki/File:Formats_de_cartes_SIM.jpg
+MT-015	File:Embedded SIM from M2M supplier Eseye with an adapter board for evaluation in a Mini-SIM socket blurred.jpg	Autor: Paul Marshall UK, Benboy00	Licencia: CC BY-SA 3.0	https://commons.wikimedia.org/wiki/File:Embedded_SIM_from_M2M_supplier_Eseye_with_an_adapter_board_for_evaluation_in_a_Mini-SIM_socket_blurred.jpg
+MT-016	File:Anker power bank lit.jpg	Autor: Saucy	Licencia: CC BY 4.0	https://commons.wikimedia.org/wiki/File:Anker_power_bank_lit.jpg
+MT-017	File:MiPowerBankPro10000mAhQC30Xiaomi20240820000.jpg	Autor: OnionBulb	Licencia: CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:MiPowerBankPro10000mAhQC30Xiaomi20240820000.jpg
+MT-018	File:Xiaomi 10000 mAh Power Bank.jpg	Autor: YipC	Licencia: CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Xiaomi_10000_mAh_Power_Bank.jpg
+MT-019	File:USB-C cable 2017 A.jpg	Autor: Fructibus	Licencia: CC0	https://commons.wikimedia.org/wiki/File:USB-C_cable_2017_A.jpg
+MT-020	File:Lightning connector.jpg	Autor: randychiu	Licencia: CC BY 2.0	https://commons.wikimedia.org/wiki/File:Lightning_connector.jpg
+MT-021	File:Blu USB 2.0 & Micro-USB cable, Hillegersberg, Rotterdam (2023) 02.jpg	Autor: Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 Intern	Licencia: CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Blu_USB_2.0_%26_Micro-USB_cable,_Hillegersberg,_Rotterdam_(2023)_02.jpg
+MT-022	File:Ipadtenthgen.jpg	Autor: Wiikiipediia	Licencia: CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Ipadtenthgen.jpg
+MT-023	File:삼성 갤럭시 탭 A9 플러스.jpg	Autor: Striker9498	Licencia: CC BY-SA 3.0	https://commons.wikimedia.org/wiki/File:%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_%ED%83%AD_A9_%ED%94%8C%EB%9F%AC%EC%8A%A4.jpg
+MT-024	File:Xiaomi Mi Band 8.jpg	Autor: DeadJacb	Licencia: CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Xiaomi_Mi_Band_8.jpg
+MT-025	File:Watch SE (2nd generation).jpg	Autor: 茅野ふたば	Licencia: CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Watch_SE_(2nd_generation).jpg
+MT-026	File:Playstation 5 modèle slim (édition standard avec lecteur de disque amovible.png	Autor: Back to our history	Licencia: CC0	https://commons.wikimedia.org/wiki/File:Playstation_5_mod%C3%A8le_slim_(%C3%A9dition_standard_avec_lecteur_de_disque_amovible.png
+MT-027	File:Nintendo-Switch-OLED-Docked.jpg	Autor: https://commons.wikimedia.org/wiki/User:PantheraLeo1359531	Licencia: CC BY 4.0	https://commons.wikimedia.org/wiki/File:Nintendo-Switch-OLED-Docked.jpg
+MT-028	File:Xbox Series S with controller.jpg	Autor: AsmodeanUnderscore	Licencia: CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Xbox_Series_S_with_controller.jpg
+MT-029	File:Laptop Asus.jpg	Autor: Losstreak	Licencia: CC BY 4.0	https://commons.wikimedia.org/wiki/File:Laptop_Asus.jpg
+MT-030	File:Lenovo ideapad corner view (26660714555).jpg	Autor: Jimmy Burns from St Petersburg, FL, USA	Licencia: CC BY 2.0	https://commons.wikimedia.org/wiki/File:Lenovo_ideapad_corner_view_(26660714555).jpg
+MT-031	File:Logitech-g502 (14155156681).jpg	Autor: Sinchen.Lin	Licencia: CC BY 2.0	https://commons.wikimedia.org/wiki/File:Logitech-g502_(14155156681).jpg
+MT-032	File:Razer BlackWidow Ultimate 2014 Elite Mechanical Gaming Keyboard.jpg	Autor: osman.gucel	Licencia: CC BY 2.0	https://commons.wikimedia.org/wiki/File:Razer_BlackWidow_Ultimate_2014_Elite_Mechanical_Gaming_Keyboard.jpg
+MT-034	File:Playstation DualSense Controller.png	Autor: Alex Cochrane	Licencia: CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Playstation_DualSense_Controller.png
+MT-035	File:Asus Vivobook 15.jpg	Autor: LeopardWin	Licencia: CC0	https://commons.wikimedia.org/wiki/File:Asus_Vivobook_15.jpg
+MT-036	File:Lenovo IdeaPad Flex14 laptop.jpg	Autor: Info-farmer	Licencia: CC0	https://commons.wikimedia.org/wiki/File:Lenovo_IdeaPad_Flex14_laptop.jpg
+MT-037	File:HP Pavilion dv2000 laptop.jpg	Autor: Aaron Patterson from Redding CA	Licencia: CC BY 2.0	https://commons.wikimedia.org/wiki/File:HP_Pavilion_dv2000_laptop.jpg
+MT-038	File:M2 Macbook Air Starlight model.jpg	Autor: KKPCW（Kyu3）	Licencia: CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:M2_Macbook_Air_Starlight_model.jpg
+MT-039	File:HP Pavilion a6050y.png	Autor: DetroitMI48226	Licencia: CC BY-SA 3.0	https://commons.wikimedia.org/wiki/File:HP_Pavilion_a6050y.png
+MT-040	File:Lenovo Computer.jpg	Autor: Lenovo Computer	Licencia: CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Lenovo_Computer.jpg
+MT-041	File:Logitech MX Master 3S HS11.jpg	Autor: Hayden Schiff	Licencia: CC BY 4.0	https://commons.wikimedia.org/wiki/File:Logitech_MX_Master_3S_HS11.jpg
+MT-042	File:LG L194WT-SF LCD monitor.jpg	Autor: florisla from Mechelen, Belgium	Licencia: CC BY-SA 2.0	https://commons.wikimedia.org/wiki/File:LG_L194WT-SF_LCD_monitor.jpg
+MT-043	File:MiNe-M 100-3005U.jpg	Autor: MiNe	Licencia: CC BY 2.0	https://commons.wikimedia.org/wiki/File:MiNe-M_100-3005U.jpg
+MT-044	File:Amazon Echo Dot 5th Generation With Clock.jpg	Autor: TaurusEmerald	Licencia: CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_5th_Generation_With_Clock.jpg
+MT-045	File:TP-Link Tapo C100.jpg	Autor: Vis M	Licencia: CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:TP-Link_Tapo_C100.jpg
+MT-046	File:Zigbee E27 Bulb.jpg	Autor: Danielrosehill	Licencia: CC BY 4.0	https://commons.wikimedia.org/wiki/File:Zigbee_E27_Bulb.jpg
+MT-047	File:Wemo Mini Smart Plug (3755).jpg	Autor: Gregory Varnum	Licencia: CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Wemo_Mini_Smart_Plug_(3755).jpg
+MT-048	File:Samsung LED TV.jpg	Autor: Kskhh	Licencia: CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Samsung_LED_TV.jpg
+MT-049	File:Samsung Series 5, Indonesia 20140422.jpg	Autor: Crisco 1492	Licencia: CC BY-SA 3.0	https://commons.wikimedia.org/wiki/File:Samsung_Series_5,_Indonesia_20140422.jpg
+MT-050	File:Airfryer Convert.jpg	Autor: Maurina Rara	Licencia: CC BY 2.0	https://commons.wikimedia.org/wiki/File:Airfryer_Convert.jpg
+MT-051	File:30+ year old oster blender (559265911).jpg	Autor: woolennium	Licencia: CC BY 2.0	https://commons.wikimedia.org/wiki/File:30%2B_year_old_oster_blender_(559265911).jpg
+MT-052	File:Robot Vacuum & Mop Combo by Xiaomi Lydsto with Self Emptying Dock and LIDAR Radar Navigation (51261190917).jpg	Autor: Smart Home Perfected	Licencia: CC BY 2.0	https://commons.wikimedia.org/wiki/File:Robot_Vacuum_%26_Mop_Combo_by_Xiaomi_Lydsto_with_Self_Emptying_Dock_and_LIDAR_Radar_Navigation_(51261190917).jpg
+MT-053	File:Microwave, Accra (IMG 20230201 103250).jpg	Autor: Matti Blume	Licencia: CC BY-SA 4.0	https://commons.wikimedia.org/wiki/File:Microwave,_Accra_(IMG_20230201_103250).jpg

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tu cuenta de Mundo Tech está lista.">
+    <title>Cuenta confirmada | Mundo Tech</title>
+
+    <link rel="icon" type="image/png" href="imagenes/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" type="text/css" href="css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="css/productos.css">
+    <link rel="stylesheet" type="text/css" href="css/paginas.css">
+    <link rel="stylesheet" type="text/css" href="css/navbar.css">
+</head>
+<body data-pagina="confirmada">
+    <!-- ===== NAVBAR DEL PROYECTO (une todas las páginas) ===== -->
+    <nav class="mt-navbar" aria-label="Secciones de Mundo Tech">
+        <div class="mt-navbar__contenido">
+            <a class="mt-navbar__marca" href="index.html">Mund<span class="mt-navbar__punto"></span><span class="mt-navbar__tech">Tech</span></a>
+            <ul class="mt-navbar__lista">
+            <li><a class="mt-navbar__enlace" href="index.html">Inicio</a></li>
+            <li><a class="mt-navbar__enlace" href="categorias.html">Categorías</a></li>
+            <li><a class="mt-navbar__enlace" href="productos.html">Productos</a></li>
+            <li><a class="mt-navbar__enlace" href="carrito.html">Carrito</a></li>
+            <li><a class="mt-navbar__enlace" href="pasarela-pagos.html">Pasarela de pago</a></li>
+            <li><a class="mt-navbar__enlace mt-navbar__enlace--activo" href="login.html" aria-current="page">Mi cuenta</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- =================== HEADER GLOBAL (lo dibuja js/cabecera.js) =================== -->
+    <header class="cabecera" id="cabecera"></header>
+
+    <main class="contenedor cuenta">
+        <section class="cuenta-tarjeta cuenta-exito" aria-labelledby="confirmada-titulo">
+            <ol class="pasos-registro" aria-label="Paso 3 de 3"><li class="hecho"></li><li class="hecho"></li><li class="hecho"></li></ol>
+            <div class="icono-exito"><i class="fas fa-check"></i></div>
+            <h1 id="confirmada-titulo">¡Tu cuenta está lista!</h1>
+            <p class="cuenta-subtitulo">Ya puedes comprar con <strong id="confirmada-correo"></strong>.</p>
+            <div class="cupon-bienvenida" id="cupon-bienvenida">
+                Tu regalo de bienvenida: 15 % de descuento con el código
+                <strong>BIENVENIDA15</strong>
+            </div>
+            <a class="btn btn-naranja" href="productos.html">Ir a la tienda</a>
+            <a class="btn btn-borde" href="index.html">Volver al inicio</a>
+        </section>
+    </main>
+
+    <footer class="pie" id="pie"></footer>
+    <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+    <script src="js/productos.js"></script>
+    <script src="js/tienda.js"></script>
+    <script src="js/cabecera.js"></script>
+    <script src="js/cuenta.js"></script>
+</body>
+</html>

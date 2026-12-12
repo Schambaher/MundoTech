@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categorías | MundoTech</title>
+    <link rel="icon" type="image/png" href="imagenes/favicon.png">
+    <link rel="stylesheet" href="css/categorias.css">
+    <link rel="stylesheet" href="css/navbar.css">
+</head>
+<body>
+    <!-- ===== NAVBAR DEL PROYECTO (une todas las páginas) ===== -->
+    <nav class="mt-navbar" aria-label="Secciones de Mundo Tech">
+        <div class="mt-navbar__contenido">
+            <a class="mt-navbar__marca" href="index.html">Mund<span class="mt-navbar__punto"></span><span class="mt-navbar__tech">Tech</span></a>
+            <ul class="mt-navbar__lista">
+            <li><a class="mt-navbar__enlace" href="index.html">Inicio</a></li>
+            <li><a class="mt-navbar__enlace mt-navbar__enlace--activo" href="categorias.html" aria-current="page">Categorías</a></li>
+            <li><a class="mt-navbar__enlace" href="productos.html">Productos</a></li>
+            <li><a class="mt-navbar__enlace" href="carrito.html">Carrito</a></li>
+            <li><a class="mt-navbar__enlace" href="pasarela-pagos.html">Pasarela de pago</a></li>
+            <li><a class="mt-navbar__enlace" href="login.html">Mi cuenta</a></li>
+            </ul>
+        </div>
+    </nav>
+    <main>
+        <header>
+            <section class="header">
+                <a href="index.html"><img src="imagenes/logo.png" alt="MundoTech"></a>
+                <form action="productos.html">
+                    <input type="search" name="q" placeholder="Búsqueda en catálogo" aria-label="Búsqueda en catálogo">
+                </form>
+                <nav id="iconos">
+                    <img src="imagenes/usuario.svg" alt="">
+                    <p><a href="login.html" id="enlace-sesion">Iniciar sesión</a></p>
+                    <a href="carrito.html" class="carrito-icono">
+                        <img src="imagenes/carrito-compras.svg" alt="Carrito">
+                        <span id="contador-carrito">0</span>
+                    </a>
+                </nav>
+            </section>
+            <nav id="menu">
+                <a href="productos.html">Categorías</a>
+                <a href="categorias.html?cat=computadoras&amp;sub=laptops">Laptops</a>
+                <a href="productos.html#todos">Marcas</a>
+                <a href="index.html">Lo más vendido</a>
+                <a href="terminos.html">Términos</a>
+                <a href="pasarela-pago.html">Medios de pago</a>
+            </nav>
+        </header>
+        <article>
+            <section id="categorias">
+                <h2>Categorías</h2>
+                <ul id="lista-categorias"><!-- js/categorias.js --></ul>
+            </section>
+            <section id="publicidad">
+                <a href="producto.html?id=MT-026"><img src="imagenes/productos/MT-026.jpg" alt="PlayStation 5 Slim en oferta"></a>
+                <button type="button" onclick="location.href='producto.html?id=MT-026'">Adquiérelo ahora</button>
+                <p>Válido hasta Diciembre o agotar stock</p>
+            </section>
+            <section id="servicios">
+                <h2>Nuestros Servicios</h2>
+               <div class="servicio">
+                    <img src="imagenes/camion.svg" alt="">
+                    <h3><a href="envio.html">Envíos a todo Lima</a></h3>
+                </div>
+                <div class="servicio">
+                    <img src="imagenes/credito.svg" alt="">
+                    <h3><a href="terminos.html">Pago Seguro</a></h3>
+                </div>
+                <div class="servicio">
+                    <img src="imagenes/auriculares.svg" alt="">
+                    <h3><a href="contacto.html">Ventas Online</a></h3>
+                </div>
+            </section>
+            <section id="noticias">
+                <h2>Noticias</h2>
+                <a href="registro.html"><img src="imagenes/portada-carrito.png" alt="Mundo Tech"></a>
+                <p>Registra tu compra y gana un regalo sorpresa</p>
+            </section>
+        </article>
+
+        <aside>
+            <section id="banner">
+                <img alt="" id="banner-imagen">
+                <h1 id="banner-titulo">CATEGORÍAS</h1>
+            </section>
+            <section id="filtros">
+                <div>
+                    <button type="button" id="btn-filtrar">Filtrar</button>
+                    <p id="total-productos">0 productos</p>
+                </div>
+                <div>
+                    <label for="orden">Ordenar por</label>
+                    <select name="" id="orden">
+                        <option value="relevancia">Relevancia</option>
+                        <option value="menor">Menor precio</option>
+                        <option value="mayor">Mayor Precio</option>
+                    </select>
+                </div>
+            </section>
+            <section id="productos"><!-- js/categorias.js --></section>
+            <div id="paginas"><!-- js/categorias.js --></div>
+        </aside>
+        <footer>
+            <a href="contacto.html"><img src="imagenes/youtube.svg" alt="YouTube"></a>
+            <a href="contacto.html"><img src="imagenes/whatsapp.svg" alt="WhatsApp"></a>
+            <a href="contacto.html"><img src="imagenes/tik-tok.svg" alt="TikTok"></a>
+            <a href="contacto.html"><img src="imagenes/instagram.svg" alt="Instagram"></a>
+            <a href="contacto.html"><img src="imagenes/facebook.svg" alt="Facebook"></a>
+        </footer>
+    </main>
+
+    <script src="js/productos.js"></script>
+    <script src="js/tienda.js"></script>
+    <script src="js/categorias.js"></script>
+</body>
+</html>

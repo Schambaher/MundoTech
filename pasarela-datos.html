@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- font family css -->
+    <!-- INTER -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <!-- SPACE GROTESK -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+
+    <!-- materialize icons -->
+     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+    <!-- normalize.css -->
+    <link rel="stylesheet"  href="css/normalize.css">
+
+    <!-- styles.css -->
+    <link rel="stylesheet" href="css/pasarela.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="icon" type="image/png" href="imagenes/favicon.png">
+
+    <title>Datos y envío | Pasarela de pagos</title>
+</head>
+<body data-pagina="datos">
+    <!-- ===== NAVBAR DEL PROYECTO (une todas las páginas) ===== -->
+    <nav class="mt-navbar" aria-label="Secciones de Mundo Tech">
+        <div class="mt-navbar__contenido">
+            <a class="mt-navbar__marca" href="index.html">Mund<span class="mt-navbar__punto"></span><span class="mt-navbar__tech">Tech</span></a>
+            <ul class="mt-navbar__lista">
+            <li><a class="mt-navbar__enlace" href="index.html">Inicio</a></li>
+            <li><a class="mt-navbar__enlace" href="categorias.html">Categorías</a></li>
+            <li><a class="mt-navbar__enlace" href="productos.html">Productos</a></li>
+            <li><a class="mt-navbar__enlace" href="carrito.html">Carrito</a></li>
+            <li><a class="mt-navbar__enlace mt-navbar__enlace--activo" href="pasarela-pagos.html" aria-current="page">Pasarela de pago</a></li>
+            <li><a class="mt-navbar__enlace" href="login.html">Mi cuenta</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="header">
+        <div class="header-content container">
+            <a class="header-logo" href="index.html">
+                <h1>Mundo <span>Tech</span></h1>
+            </a>
+            <p class="header-text">Checkout · Tecnología a un paso de ti</p>
+        </div>
+    </header>
+
+    <main class="payment container">
+
+        <div class="payment-header">
+            <nav class="payment-main" aria-label="Pasos de la compra">
+                <ul class="payment-main-buttons">
+                    <li class="payment-main-button">
+                        <a class="payment-button done-button" href="pasarela-pagos.html">1. resumen <i class="material-icons">arrow_forward</i></a>
+                    </li>
+                    <li class="payment-main-button">
+                        <a class="payment-button active-button" href="pasarela-datos.html" aria-current="step">2. datos y envío <i class="material-icons">arrow_forward</i></a>
+                    </li>
+                    <li class="payment-main-button">
+                        <a class="payment-button" href="pasarela-pago.html">3. pago <i class="material-icons">arrow_forward</i></a>
+                    </li>
+                    <li class="payment-main-button">
+                        <span class="payment-button">4. confirmación <i class="material-icons">arrow_forward</i></span>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+
+
+        <div class="payment-summary">
+
+            <div class="summary-header">
+                <h3>checkout / datos y envío</h3>
+                <h2>¿a dónde enviamos tu pedido?</h2>
+                <p>completa tus datos para la entrega y el comprobante</p>
+            </div>
+
+            <form class="summary-products payment-form" id="form-datos" novalidate>
+                <h2 class="summary-products-title">Contacto</h2>
+                <div class="payment-field">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" autocomplete="email" required>
+                </div>
+                <label class="payment-check"><input type="checkbox" id="novedades"> Enviarme novedades y ofertas por correo electrónico</label>
+
+                <h2 class="summary-products-title">Datos</h2>
+                <div class="payment-row">
+                    <div class="payment-field">
+                        <label for="nombres">Nombres</label>
+                        <input type="text" id="nombres" autocomplete="given-name" required>
+                    </div>
+                    <div class="payment-field">
+                        <label for="apellidos">Apellidos</label>
+                        <input type="text" id="apellidos" autocomplete="family-name" required>
+                    </div>
+                </div>
+                <div class="payment-row">
+                    <div class="payment-field">
+                        <label for="tipo-documento">Tipo de documento</label>
+                        <select id="tipo-documento">
+                            <option value="DNI">DNI</option>
+                            <option value="CE">Carné de extranjería</option>
+                            <option value="Pasaporte">Pasaporte</option>
+                        </select>
+                    </div>
+                    <div class="payment-field">
+                        <label for="numero-documento">Número de documento</label>
+                        <input type="text" id="numero-documento" inputmode="numeric" required>
+                    </div>
+                </div>
+                <div class="payment-field payment-field-half">
+                    <label for="celular">Celular</label>
+                    <input type="tel" id="celular" inputmode="numeric" placeholder="9XX XXX XXX" autocomplete="tel" required>
+                </div>
+
+                <h2 class="summary-products-title">Envío</h2>
+                <div class="payment-row payment-row-3">
+                    <div class="payment-field">
+                        <label for="pais">País / región</label>
+                        <select id="pais" disabled><option>Perú</option></select>
+                    </div>
+                    <div class="payment-field">
+                        <label for="departamento">Departamento</label>
+                        <select id="departamento" disabled><option>Lima</option></select>
+                    </div>
+                    <div class="payment-field">
+                        <label for="provincia">Provincia</label>
+                        <select id="provincia" disabled><option>Lima</option></select>
+                    </div>
+                </div>
+                <div class="payment-row">
+                    <div class="payment-field">
+                        <label for="distrito">Distrito</label>
+                        <select id="distrito"></select>
+                    </div>
+                    <div class="payment-field">
+                        <label for="direccion">Dirección</label>
+                        <input type="text" id="direccion" autocomplete="street-address" placeholder="Av. / Calle, número, dpto." required>
+                    </div>
+                </div>
+                <div class="payment-field">
+                    <label for="referencia">Referencia (opcional)</label>
+                    <input type="text" id="referencia" placeholder="Ej.: frente al parque">
+                </div>
+                <p class="payment-note">Por ahora solo hacemos envíos a Lima Metropolitana.</p>
+            </form>
+
+            <div class="summary-buys">
+
+                <h2 class="summary-buys-title">Total de tu compra</h2>
+                <div class="summary-buys-parcial">
+                    <p>Producto: <span id="total-productos">S/ 0.00</span></p>
+                    <p id="fila-descuento" hidden><span>Descuento <small id="nombre-cupon"></small>:</span> <span id="total-descuento"></span></p>
+                    <p>Envio: <span id="total-envio">-</span></p>
+                </div>
+
+                <div class="summary-buys-total">
+                    <p>total: <span id="total-final">S/ 0.00</span></p>
+                    <p id="total-igv">Impuestos incluidos</p>
+                    <button id="btn-continuar" type="button">Continuar con el pago
+                        <i class="material-icons">arrow_forward</i>
+                    </button>
+                </div>
+                <p class="summary-delivery-info-delivery"><i class="material-icons">local_shipping</i> <span id="total-entrega"></span></p>
+                <a class="summary-link" href="carrito.html"><i class="material-icons">shopping_bag</i> Volver al carrito</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <ul class="footer-links">
+                <li><a href="reembolso.html">Política de reembolso</a></li>
+                <li><a href="envio.html">Envío</a></li>
+                <li><a href="privacidad.html">Política de privacidad</a></li>
+                <li><a href="terminos.html">Términos del servicio</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="cookies.html">Cookies</a></li>
+            </ul>
+            <p class="footer-copy">Mundo Tech <span>tecnologia que va contigo</span></p>
+        </div>
+    </footer>
+
+    <script src="js/productos.js"></script>
+    <script src="js/tienda.js"></script>
+    <script src="js/pasarela.js"></script>
+</body>
+</html>
